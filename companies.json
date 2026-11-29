@@ -1,0 +1,451 @@
+[
+  {
+    "name": "北方稀土",
+    "code": "600111",
+    "market": "A股",
+    "part": "资源与分离",
+    "element": "镨钕",
+    "stage": "已有生产",
+    "logic": "轻稀土分离、金属及新材料；镨钕是重要价值驱动。",
+    "watch": "镨钕实现售价、关联精矿采购价、产销与毛利。",
+    "risk": "原料同步涨价可能抵消产品涨价收益；白云鄂博矿山权益不能全部归给上市公司。",
+    "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-18/600111_20260418_EVT0.pdf",
+    "date": "2026-11-29",
+    "basis": "2025年报 / 2026年披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "中稀有色",
+    "code": "600259",
+    "market": "A股",
+    "part": "资源与分离",
+    "element": "中重稀土",
+    "stage": "已有生产",
+    "logic": "原广晟有色；广东离子型稀土矿山与分离布局。",
+    "watch": "镝铽实际产销、自有原料占比、指标和矿山运行。",
+    "risk": "并非纯镝铽敞口；海外报价不等于国内实现售价。",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-20/1225018116.PDF",
+    "date": "2026-11-29",
+    "basis": "2025年报 / 2026年披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "中国稀土",
+    "code": "000831",
+    "market": "A股",
+    "part": "资源与分离",
+    "element": "中重稀土",
+    "stage": "已有生产",
+    "logic": "资源开发、离子型矿采选、分离及金属合金。",
+    "watch": "湖南稀土产销、原料保障、产品差价与资产权益。",
+    "risk": "上市公司不代表中国稀土集团全部资产；未投产矿权不能算当期利润。",
+    "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/b80a5791-4d3c-4af2-b87e-b47c20b248b1.PDF",
+    "date": "2026-11-29",
+    "basis": "2025年报 / 2026年披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "盛和资源",
+    "code": "600392",
+    "market": "A股",
+    "part": "资源与分离",
+    "element": "综合稀土",
+    "stage": "已有生产",
+    "logic": "国内外资源渠道、选矿、分离、金属与回收。",
+    "watch": "控股与参股权益、包销条款、项目融资和加工价差。",
+    "risk": "合作或参股不代表拥有全部资源与利润；建设阶段需单独估值。",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225258047.PDF",
+    "date": "2026-11-29",
+    "basis": "2025年报 / 2026年披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "厦门钨业",
+    "code": "600549",
+    "market": "A股",
+    "part": "综合产业链",
+    "element": "综合稀土",
+    "stage": "已有生产",
+    "logic": "稀土产业延伸至磁材，同时经营钨钼和电池材料。",
+    "watch": "稀土分部利润、磁材订单、集团资本开支分配。",
+    "risk": "公司整体表现受多个产业影响，稀土价格弹性会被其他业务稀释。",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225166560.PDF",
+    "date": "2026-11-29",
+    "basis": "2025年报 / 2026年披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "金力永磁",
+    "code": "300748 / 06680",
+    "market": "A股 / 港股",
+    "part": "磁材制造",
+    "element": "钕铁硼",
+    "stage": "已有生产",
+    "logic": "高性能钕铁硼磁材，关注汽车、空调和风电客户。",
+    "watch": "订单、产能利用率、单位盈利、晶界扩散技术。",
+    "risk": "原料涨价可能产生传导时滞；产能不等于订单。",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0401/2026040103013_c.pdf",
+    "date": "2026-11-29",
+    "basis": "2025年报 / 2026年披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "中科三环",
+    "code": "000970",
+    "market": "A股",
+    "part": "磁材制造",
+    "element": "钕铁硼",
+    "stage": "已有生产",
+    "logic": "稀土永磁材料与产品，关注客户结构及加工能力。",
+    "watch": "销量、单位毛利、存货、原料价格传导。",
+    "risk": "材料价格上涨不一定改善加工利润，低价竞争和减值影响业绩。",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225043198.PDF",
+    "date": "2026-11-29",
+    "basis": "2025年报 / 2026年披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "正海磁材",
+    "code": "300224",
+    "market": "A股",
+    "part": "磁材制造",
+    "element": "钕铁硼",
+    "stage": "已有生产",
+    "logic": "高性能钕铁硼及组件，关注高端客户和低重稀土技术。",
+    "watch": "客户认证、新产能利用、订单及现金回款。",
+    "risk": "扩产折旧、客户需求或原料波动可能压缩利润。",
+    "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12047199",
+    "date": "2026-11-29",
+    "basis": "2025年报 / 2026年披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "宁波韵升",
+    "code": "600366",
+    "market": "A股",
+    "part": "磁材制造",
+    "element": "钕铁硼",
+    "stage": "已有生产",
+    "logic": "钕铁硼永磁材料，观察汽车、工业与消费电子需求。",
+    "watch": "产品结构、单位盈利、库存与产能利用。",
+    "risk": "同业竞争、需求变化、原料传导和库存损失。",
+    "url": "https://www.bse.cn/disclosure/2026/2026-09-29/cc46d1e4f4a4455585e6a77e2bf4f1c4.pdf",
+    "date": "2026-11-29",
+    "basis": "同行招股资料引述年报",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "英洛华",
+    "code": "000795",
+    "market": "A股",
+    "part": "磁材制造",
+    "element": "钕铁硼",
+    "stage": "已有生产",
+    "logic": "钕铁硼磁材及电机等业务。",
+    "watch": "磁材与电机各自利润、订单质量、现金流。",
+    "risk": "多业务结构需分部分析；磁材景气不等于整体利润同步。",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-21/1225022548.PDF",
+    "date": "2026-11-29",
+    "basis": "2025年报 / 2026年披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "华宏科技",
+    "code": "002645",
+    "market": "A股",
+    "part": "循环回收",
+    "element": "再生稀土",
+    "stage": "已有生产",
+    "logic": "钕铁硼废料综合回收，同时有再生资源装备业务。",
+    "watch": "废料采购成本、回收率、产品差价、营运资金。",
+    "risk": "产品和废料价格可能同步上涨；高收入不等于高加工利润。",
+    "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-22/360989f3-78ac-4b2a-afd8-7171dfa0bcb0.PDF",
+    "date": "2026-11-29",
+    "basis": "2025年报 / 2026年披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "Lynas Rare Earths",
+    "code": "LYC",
+    "market": "澳股",
+    "part": "资源与分离",
+    "element": "镨钕 / 镝铽",
+    "stage": "已有生产",
+    "logic": "矿山与分离业务，产品已扩展至镝、铽和钐。",
+    "watch": "可售产量、产品组合、溢价长协和扩建成本。",
+    "risk": "不同元素的销量和盈利贡献需分别核对。",
+    "url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20261029/732_ASX-FTP-6A1352172_en-us_0.PDF",
+    "date": "2026-11-29",
+    "basis": "2026年9月季度报告",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "MP Materials",
+    "code": "MP",
+    "market": "美股",
+    "part": "综合产业链",
+    "element": "镨钕 / 磁体",
+    "stage": "生产与爬坡",
+    "logic": "Mountain Pass矿山与分离，向金属和磁体延伸。",
+    "watch": "NdPr成本、磁体交付、政策合同和资本开支。",
+    "risk": "价格支持不等于股价保底；建设与融资可能稀释每股回报。",
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000048/mp-20260630.htm",
+    "date": "2026-11-29",
+    "basis": "2026年半年报",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "Neo Performance Materials",
+    "code": "NEO",
+    "market": "加股",
+    "part": "磁材制造",
+    "element": "分离 / 合金 / 磁体",
+    "stage": "生产与爬坡",
+    "logic": "分离与磁性材料，布局欧洲磁体供应链。",
+    "watch": "Narva交付、客户认证、扩产和Silmet原料保障。",
+    "risk": "欧洲产能投放仍需盈利验证，非中国注册不等于全链不依赖中国。",
+    "url": "https://www.neomaterials.com/estonia/",
+    "date": "2026-11-29",
+    "basis": "公司项目披露",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "Iluka Resources",
+    "code": "ILU",
+    "market": "澳股",
+    "part": "资源与分离",
+    "element": "镨钕 / 镝铽",
+    "stage": "建设与开发",
+    "logic": "原有矿砂业务，Eneabba稀土精炼项目在建。",
+    "watch": "融资落实、工程进度、试产与单位成本。",
+    "risk": "不能把规划产能计为当期产量；建设超支与延期风险。",
+    "url": "https://www.iluka.com/media/uhakaf1b/28oct26-quarterly-review-to-30-september-2026.pdf",
+    "date": "2026-11-29",
+    "basis": "2026年三季度报告",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "Energy Fuels",
+    "code": "UUUU / EFR",
+    "market": "美股 / 加股",
+    "part": "资源与分离",
+    "element": "铀 / 稀土",
+    "stage": "生产与扩建",
+    "logic": "铀和稀土加工业务，向重稀土分离延伸。",
+    "watch": "合格批量供货、回收率、扩建资金与原料来源。",
+    "risk": "公斤级产出不能直接外推商业规模利润，铀业务同样影响估值。",
+    "url": "https://investors.energyfuels.com/2026-03-25-Energy-Fuels-Announces-First-U-S-Primary-Production-of-Critical-Heavy-Rare-Earth-Material-in-Decades",
+    "date": "2026-11-29",
+    "basis": "2026年3月技术进展公告",
+    "themes": [
+      "稀土",
+      "铀与核燃料"
+    ]
+  },
+  {
+    "name": "USA Rare Earth",
+    "code": "USAR",
+    "market": "美股",
+    "part": "综合产业链",
+    "element": "资源 / 合金 / 磁体",
+    "stage": "生产与整合",
+    "logic": "金属合金、磁体及资源布局，含并购资产。",
+    "watch": "并购整合、分离原料、磁体良率与资金需求。",
+    "risk": "各环节成熟度不同，不能把整条规划链视为已满产。",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm",
+    "date": "2026-11-29",
+    "basis": "2026年三季报",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "Aclara Resources",
+    "code": "ARA",
+    "market": "加股",
+    "part": "资源与分离",
+    "element": "中重稀土",
+    "stage": "建设与开发",
+    "logic": "南美离子型稀土资源与美国分离设施规划。",
+    "watch": "许可、可研、包销、融资和每股项目权益。",
+    "risk": "开发型敞口；地质资源与商业交付之间仍有建设风险。",
+    "url": "https://aclara-re.com/investor",
+    "date": "2026-11-29",
+    "basis": "公司投资者资料",
+    "themes": [
+      "稀土"
+    ]
+  },
+  {
+    "name": "山东黄金",
+    "code": "600547",
+    "market": "A股 / 港股",
+    "part": "黄金矿山",
+    "element": "黄金",
+    "stage": "历史待复核",
+    "logic": "黄金矿业公司，A/H代码见公司披露。",
+    "watch": "权益产量、单位成本、资本开支、负债。",
+    "risk": "金价下行或成本、建设支出吞噬现金流。",
+    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0827/2025082702029_c.pdf",
+    "date": "2026-09-19",
+    "basis": "旧版研究记录，未作本期公司复核",
+    "themes": [
+      "黄金"
+    ]
+  },
+  {
+    "name": "中国海油",
+    "code": "600938",
+    "market": "A股 / 港股",
+    "part": "油气开采",
+    "element": "原油",
+    "stage": "历史待复核",
+    "logic": "官网披露从事原油天然气勘探、开发、生产及销售。",
+    "watch": "实现油价、桶油成本、产量、资本开支与分红覆盖。",
+    "risk": "油价回落或投资扩张导致自由现金流下降。",
+    "url": "https://www.cnoocltd.com/english/",
+    "date": "2026-09-19",
+    "basis": "旧版研究记录，未作本期公司复核",
+    "themes": [
+      "原油"
+    ]
+  },
+  {
+    "name": "Freeport-McMoRan",
+    "code": "FCX",
+    "market": "美股",
+    "part": "铜矿采选",
+    "element": "铜 / 金 / 钼",
+    "stage": "已有生产",
+    "logic": "铜矿经营，伴生金和钼；关注Grasberg复产、铜产销与现金成本。",
+    "watch": "权益产量、实际售价、Grasberg爬坡、资本开支和现金流。",
+    "risk": "铜价上涨仍可能被复产成本、销售时点与资本开支抵消；并非纯铜价格工具。",
+    "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+    "basis": "2026年三季报",
+    "date": "2026-11-29",
+    "themes": [
+      "铜"
+    ],
+    "origin": "webcast-2026-11-16"
+  },
+  {
+    "name": "Cameco",
+    "code": "CCJ / CCO",
+    "market": "美股 / 加股",
+    "part": "核燃料",
+    "element": "铀 / 燃料服务",
+    "stage": "已有生产",
+    "logic": "铀生产与采购、燃料服务及Westinghouse投资；需按业务拆解核能敞口。",
+    "watch": "长协实现售价、交付量、自有生产与外购成本、燃料服务及Westinghouse贡献。",
+    "risk": "现货铀价上涨不一定立即传导至长协；矿山维护、外购和运输可能影响毛利与交付。",
+    "url": "https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3",
+    "basis": "2026年三季度披露",
+    "date": "2026-11-29",
+    "themes": [
+      "铀与核燃料"
+    ],
+    "origin": "webcast-2026-11-16"
+  },
+  {
+    "name": "Kazatomprom",
+    "code": "KAP",
+    "market": "英股 GDR",
+    "part": "核燃料",
+    "element": "铀",
+    "stage": "已有生产",
+    "logic": "铀生产与销售；伦敦KAP为GDR，需区别权益产量、集团产量与销售口径。",
+    "watch": "权益产量、酸等投入品、物流、合同实现价与合资权益。",
+    "risk": "哈萨克斯坦经营、物流及合资风险；GDR交易和税务条件不同于普通美股。",
+    "url": "https://www.investormeetcompany.com/companies/joint-stock-company-national-atomic-company-kazatomprom/rns/4946639/view",
+    "basis": "发行人2026年三季度运营公告，经RNS渠道发布",
+    "date": "2026-11-29",
+    "themes": [
+      "铀与核燃料"
+    ],
+    "origin": "webcast-2026-11-16"
+  },
+  {
+    "name": "Albemarle",
+    "code": "ALB",
+    "market": "美股",
+    "part": "锂资源与加工",
+    "element": "锂 / 特种材料",
+    "stage": "已有生产",
+    "logic": "锂资源与化学品加工，同时有特种材料业务；成本与实现价共同驱动盈利。",
+    "watch": "锂盐及锂辉石实现价、销量、库存、加工利润与自由现金流。",
+    "risk": "需求增长可能被供给扩张和降价抵消，其他业务会改变整体盈利弹性。",
+    "url": "https://www.albemarle.com/us/en/news/albemarle-reports-third-quarter-2026-results",
+    "basis": "2026年三季度业绩公告",
+    "date": "2026-11-29",
+    "themes": [
+      "电池材料"
+    ],
+    "origin": "webcast-2026-11-16"
+  },
+  {
+    "name": "PLS Group",
+    "code": "PLS",
+    "market": "澳股",
+    "part": "锂资源与加工",
+    "element": "锂辉石 / 锂化学品",
+    "stage": "已有生产",
+    "logic": "Pilgangoora硬岩锂生产及下游化学品布局；上游与合资加工需分别估值。",
+    "watch": "精矿实际售价、品位、单位成本、复产扩产与现金余额。",
+    "risk": "锂价下行、供给恢复和扩产成本可能抵消销量增长。",
+    "url": "https://www.pls.com/invest/investing-in-pls",
+    "basis": "公司投资者资料，含FY26指标",
+    "date": "2026-11-29",
+    "themes": [
+      "电池材料"
+    ],
+    "origin": "webcast-2026-11-16"
+  },
+  {
+    "name": "SQM",
+    "code": "SQM",
+    "market": "美股 ADR",
+    "part": "锂资源与加工",
+    "element": "锂 / 碘 / 植物营养",
+    "stage": "已有生产",
+    "logic": "锂及衍生品，同时经营碘与植物营养；需区分业务、合资和股东权益。",
+    "watch": "锂实现价、销售量、运营权益安排、扩产支出与非锂业务。",
+    "risk": "锂价回落、经营及权益安排变化、扩产和汇率影响利润；ADR与本地股不同。",
+    "url": "https://www.sec.gov/Archives/edgar/data/909037/000090903726000042/a6-ksqmx3q2026earningsrele.htm",
+    "basis": "2026年11月17日披露三季度结果",
+    "date": "2026-11-29",
+    "themes": [
+      "电池材料"
+    ],
+    "origin": "webcast-2026-11-16"
+  }
+]

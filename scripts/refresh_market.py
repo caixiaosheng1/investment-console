@@ -3,6 +3,7 @@ import argparse,concurrent.futures,csv,datetime as dt,io,json,math,pathlib,re,su
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 TODAY=dt.date.fromisoformat('2026-11-29') # research cutoff; change explicitly for a new research edition
 MAPPING={'600111':'600111.SS','600259':'600259.SS','000831':'000831.SZ','600392':'600392.SS','600549':'600549.SS','300748 / 06680':'300748.SZ','000970':'000970.SZ','300224':'300224.SZ','600366':'600366.SS','000795':'000795.SZ','002645':'002645.SZ','LYC':'LYC.AX','MP':'MP','NEO':'NEO.TO','ILU':'ILU.AX','UUUU / EFR':'UUUU','USAR':'USAR','ARA':'ARA.TO','600547':'600547.SS','600938':'600938.SS'}
+MAPPING.update({'FCX': 'FCX', 'CCJ / CCO': 'CCJ', 'KAP': 'KAP.IL', 'ALB': 'ALB', 'PLS': 'PLS.AX', 'SQM': 'SQM'})
 def get(url):
  r=subprocess.run(['curl','-sS','-L','--fail','--max-time','30','-A','Mozilla/5.0',url],capture_output=True,text=True)
  if r.returncode:raise ValueError(r.stderr.strip()[-180:])
@@ -50,7 +51,7 @@ if __name__=='__main__':
  (ROOT/'market-data.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
  p=ROOT/'index.html';s=p.read_text()
  if '/* MARKET_START */' in s:
-  s=re.sub(r'/\* MARKET_START \*/.*?/\* MARKET_END \*/','/* MARKET_START */\nconst marketSnapshot='+json.dumps(result,ensure_ascii=False)+';\n/* MARKET_END */',s,flags=re.S);p.write_text(s)
+  s=re.sub(r'/\* MARKET_START \*/.*?/\* MARKET_END \*/',lambda _: '/* MARKET_START */\nconst marketSnapshot='+json.dumps(result,ensure_ascii=False)+';\n/* MARKET_END */',s,flags=re.S);p.write_text(s)
  print('Coverage:',sum(x['status']=='ok' for x in stocks.values()),'/',len(stocks))
  for k,v in stocks.items():print(k,v.get('date'),v.get('close'),v.get('trend'),v.get('error',''))
  print('VIX',vix)

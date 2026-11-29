@@ -48,5 +48,25 @@
     "impact": "建设兑现线索；后续看施工、调试和合格产品交付。",
     "caveat": "公告日期与工程统计时点不同；工程完成度不代表商业产量或利润。",
     "url": "https://www.iluka.com/media/gw1fcmzh/2nov26-eneabba-rare-earths-refinery-investor-site-visit.pdf"
+  },
+  {
+    "code": "SQM",
+    "date": "2026-11-17",
+    "type": "risk",
+    "title": "需求增长与锂价回落同时出现",
+    "fact": "SQM三季度披露中，管理层称汽车与储能支持锂需求，同时指出市场锂价较二季度高点明显回落。",
+    "impact": "需求增速不能直接推导锂价和股价上涨，需核对实现价、销量和权益。",
+    "caveat": "需求预测属于公司判断，价格描述对应公告时点；多业务利润不能全部归因于锂。",
+    "url": "https://www.sec.gov/Archives/edgar/data/909037/000090903726000042/a6-ksqmx3q2026earningsrele.htm"
+  },
+  {
+    "code": "CCJ / CCO",
+    "date": "2026-10-30",
+    "type": "progress",
+    "title": "核燃料业绩需要结合合同与交付",
+    "fact": "Cameco三季度披露显示，业绩受交付节奏、销量、单位成本及Westinghouse贡献共同影响。",
+    "impact": "现货铀价与公司长协实现价分开跟踪，核电扩张仍需转化为订单和利润。",
+    "caveat": "按10月30日披露日期计时，超过30天退出近期列表；本次直播不重置原公告日期。",
+    "url": "https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3"
   }
 ]

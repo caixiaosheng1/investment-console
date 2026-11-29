@@ -1,0 +1,47 @@
+[
+  {
+    "id": "sprott-webcast-2026-11-16",
+    "url": "https://sprottetfs.com/insights/webcast-replay-one-theme-many-materials-capturing-the-critical-materials-opportunity/",
+    "sourceDate": "2026-11-16",
+    "dateMeaning": "网页标注回放日期；实际录制日未另核实",
+    "integratedAt": "2026-11-29",
+    "type": "文字稿回放",
+    "speakers": [
+      "Sara Marshall 主持",
+      "Steve Schoffstall Sprott嘉宾",
+      "Sanjana Prabhakar Nasdaq嘉宾"
+    ],
+    "newThemes": [
+      "铜",
+      "铀与核燃料",
+      "电池材料",
+      "ETF工具比较"
+    ],
+    "mergedThemes": [
+      "稀土供应安全",
+      "白银工业需求",
+      "政府支持不等于股东回报"
+    ],
+    "newCompanies": [
+      "FCX",
+      "CCJ / CCO",
+      "KAP",
+      "ALB",
+      "PLS",
+      "SQM"
+    ],
+    "existingCompanies": [
+      "LYC",
+      "MP",
+      "UUUU / EFR"
+    ],
+    "heldClaims": [
+      "160%电力增长缺少年份终点与基准说明",
+      "太阳能约占50%可能混淆新增装机与发电结构",
+      "指数重叠数出现10与11两种表述",
+      "单股上限与材料上限表述混用，正式方法待核",
+      "长期铀缺口及现货报价仅为当时嘉宾假设，未作为当前行情"
+    ],
+    "sameSourceFamily": "Sprott与11月24日文章属于同一来源体系，重复不计独立验证"
+  }
+]
