@@ -1,0 +1,52 @@
+[
+  {
+    "code": "MP",
+    "date": "2026-11-05",
+    "type": "positive",
+    "title": "GM磁体认证完成，产销同比增长",
+    "fact": "MP披露第三季度NdPr产量1,018吨、销量1,020吨；GM认证完成，可售磁体交付与收入预计从Q4开始。",
+    "impact": "有助于验证下游商业化；仍需核对Q4实际交付与毛利。",
+    "caveat": "季度销售包含内部交易口径；交付预期不等于已兑现收入，事件可能已被市场定价。",
+    "url": "https://investors.mpmaterials.com/investor-news/news-details/2026/MP-Materials-Reports-Third-Quarter-2026-Results/default.aspx"
+  },
+  {
+    "code": "MP",
+    "date": "2026-11-05",
+    "type": "risk",
+    "title": "GAAP仍亏损，盈利口径需要区分",
+    "fact": "同一季报披露净亏损约2,071万美元，同时调整后净利润为正。",
+    "impact": "应结合政策支持收入、启动成本、资本开支和现金流判断盈利质量。",
+    "caveat": "不能将调整后盈利直接视为GAAP盈利，也不能由亏损单独推出股价必跌。",
+    "url": "https://investors.mpmaterials.com/investor-news/news-details/2026/MP-Materials-Reports-Third-Quarter-2026-Results/default.aspx"
+  },
+  {
+    "code": "NEO",
+    "date": "2026-11-09",
+    "type": "positive",
+    "title": "Neo上调全年调整后EBITDA指引",
+    "fact": "公司将2026年调整后EBITDA指引上调至1.80亿—1.85亿美元；欧洲磁体已开始商业交付。",
+    "impact": "经营及交付进展提供验证线索，但增长同时来自稀有金属等其他业务。",
+    "caveat": "指引有条件；前三季度经营现金流仍净流出约5,300万美元，不能只看利润指标。",
+    "url": "https://www.neomaterials.com/neo-performance-materials-reports-third-quarter-2026-results/"
+  },
+  {
+    "code": "600938",
+    "date": "2026-11-12",
+    "type": "positive",
+    "title": "渤海超深层油气勘探取得进展",
+    "fact": "公司宣布渤海超深层火山岩地层发现高产油气井，测试日产天然气约80万立方米。",
+    "impact": "扩展天然气勘探前景，长期关注储量评价与开发经济性。",
+    "caveat": "测试流量不等于商业持续产量，发现不能直接计入当期利润。",
+    "url": "https://www.cnoocltd.com/xwzx/gsxw/2026/202611/t20261111_123325.html"
+  },
+  {
+    "code": "ILU",
+    "date": "2026-11-02",
+    "type": "progress",
+    "title": "Eneabba精炼厂建设资料更新",
+    "fact": "11月2日投资者资料列示：截至9月30日工程完成度65%，总资本估算17亿—18亿澳元。",
+    "impact": "建设兑现线索；后续看施工、调试和合格产品交付。",
+    "caveat": "公告日期与工程统计时点不同；工程完成度不代表商业产量或利润。",
+    "url": "https://www.iluka.com/media/gw1fcmzh/2nov26-eneabba-rare-earths-refinery-investor-site-visit.pdf"
+  }
+]
