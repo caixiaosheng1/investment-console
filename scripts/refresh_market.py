@@ -1,24 +1,42 @@
 """Fetch dated public daily snapshots. Run from repository root. Never invent missing prices."""
 import argparse,concurrent.futures,csv,datetime as dt,io,json,math,pathlib,re,subprocess,statistics,urllib.parse
+from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(__file__).resolve().parent.parent
-TODAY=dt.date.fromisoformat('2026-11-29') # research cutoff; change explicitly for a new research edition
+NOW=dt.datetime.now(dt.timezone.utc)
+TODAY=NOW.date() # quote cutoff only; never advances the research edition
 MAPPING={'600111':'600111.SS','600259':'600259.SS','000831':'000831.SZ','600392':'600392.SS','600549':'600549.SS','300748 / 06680':'300748.SZ','000970':'000970.SZ','300224':'300224.SZ','600366':'600366.SS','000795':'000795.SZ','002645':'002645.SZ','LYC':'LYC.AX','MP':'MP','NEO':'NEO.TO','ILU':'ILU.AX','UUUU / EFR':'UUUU','USAR':'USAR','ARA':'ARA.TO','600547':'600547.SS','600938':'600938.SS'}
 MAPPING.update({'FCX': 'FCX', 'CCJ / CCO': 'CCJ', 'KAP': 'KAP.IL', 'ALB': 'ALB', 'PLS': 'PLS.AX', 'SQM': 'SQM'})
 def get(url):
- r=subprocess.run(['curl','-sS','-L','--fail','--max-time','30','-A','Mozilla/5.0',url],capture_output=True,text=True)
+ r=subprocess.run(['curl','-sS','-L','--fail','--retry','2','--retry-delay','3','--max-time','30','-A','Mozilla/5.0',url],capture_output=True,text=True)
  if r.returncode:raise ValueError(r.stderr.strip()[-180:])
  return r.stdout
+
+def closed_session(date, sym, meta):
+ """Reject intraday bars; local exchange clocks handle DST and cross-market runs."""
+ zone, hour, minute = ('America/New_York',16,30)
+ for suffix, values in {'.SS':('Asia/Shanghai',15,30),'.SZ':('Asia/Shanghai',15,30),'.AX':('Australia/Sydney',17,0),'.TO':('America/Toronto',16,30),'.IL':('Europe/London',17,0)}.items():
+  if sym.endswith(suffix):zone,hour,minute=values;break
+ local=NOW.astimezone(ZoneInfo(zone))
+ if date<local.date():return True
+ if date>local.date() or date.weekday()>=5:return False
+ if local.time()<dt.time(hour,minute):return False
+ period=meta.get('currentTradingPeriod',{}).get('regular',{})
+ end=period.get('end')
+ if end and dt.datetime.fromtimestamp(end,ZoneInfo(zone)).date()==date:
+  return NOW>=dt.datetime.fromtimestamp(end,dt.timezone.utc)+dt.timedelta(minutes=30)
+ return True
 
 def calculate(code,sym):
  url='https://query2.finance.yahoo.com/v8/finance/chart/'+urllib.parse.quote(sym)+'?range=3mo&interval=1d'
  try:
   raw=get(url);d=json.loads(raw)['chart']['result'][0];q=d['indicators']['quote'][0];adj=d['indicators'].get('adjclose',[{}])[0].get('adjclose',q['close'])
   rows=[]
-  tz=dt.timezone(dt.timedelta(seconds=d['meta'].get('gmtoffset',0)))
+  tz=ZoneInfo(d['meta']['exchangeTimezoneName']) if d['meta'].get('exchangeTimezoneName') else dt.timezone(dt.timedelta(seconds=d['meta'].get('gmtoffset',0)))
   for i,t in enumerate(d['timestamp']):
    if q['close'][i] is None or adj[i] is None:continue
    date=dt.datetime.fromtimestamp(t,tz).date()
-   if date>TODAY:continue
+   if date>TODAY or not closed_session(date,sym,d['meta']):continue
+   if not all(math.isfinite(v) and v>0 for v in [q['close'][i],adj[i]]):continue
    rows.append({'date':str(date),'close':q['close'][i],'adjusted':adj[i]})
   rows=sorted({x['date']:x for x in rows}.values(),key=lambda x:x['date'])
   if len(rows)<21:raise ValueError('少于21个有效日线样本')
@@ -31,7 +49,7 @@ def calculate(code,sym):
  except Exception as e:return code,{'symbol':sym,'status':'missing','error':str(e),'quoteUrl':'https://finance.yahoo.com/quote/'+urllib.parse.quote(sym)+'/history/'}
 
 if __name__=='__main__':
- parser=argparse.ArgumentParser();parser.add_argument('--as-of',required=True,help='Research cutoff YYYY-MM-DD');args=parser.parse_args();TODAY=dt.date.fromisoformat(args.as_of)
+ parser=argparse.ArgumentParser();parser.add_argument('--as-of',default=str(TODAY),help='Quote cutoff YYYY-MM-DD (default: current UTC date)');args=parser.parse_args();TODAY=dt.date.fromisoformat(args.as_of)
  previous_path=ROOT/'market-data.json'
  previous=json.loads(previous_path.read_text()) if previous_path.exists() else {}
  with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:stocks=dict(pool.map(lambda p:calculate(*p),MAPPING.items()))
@@ -41,17 +59,23 @@ if __name__=='__main__':
   last,prev=rows[-1],rows[-2]
   vix={'date':str(dt.datetime.strptime(last['DATE'],'%m/%d/%Y').date()),'close':float(last['CLOSE']),'changePoints':round(float(last['CLOSE'])-float(prev['CLOSE']),2),'source':'Cboe官方历史日线','url':'https://www.cboe.com/tradable-products/vix/','csvUrl':'https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv','status':'ok'}
  except Exception as e:vix={'status':'missing','error':str(e)}
+ successful=sum(q['status']!='missing' for q in stocks.values())
+ if not successful:raise SystemExit('All equity sources failed; keep the published snapshot unchanged')
  for code,q in stocks.items():
   old=previous.get('stocks',{}).get(code,{})
-  if q['status']=='missing' and old.get('date') and old['date']<=str(TODAY):
-   stocks[code]={**old,'refreshError':q.get('error'),'status':'stale' if (TODAY-dt.date.fromisoformat(old['date'])).days>7 else 'ok'}
+  if old.get('date') and old['date']<=str(TODAY) and (q['status']=='missing' or q.get('date','')<old['date']):
+   stocks[code]={**old,'refreshError':q.get('error','Source returned older data; retained newer close'),'status':'stale' if (TODAY-dt.date.fromisoformat(old['date'])).days>7 else 'ok'}
  if vix['status']=='missing' and previous.get('vix',{}).get('date'):
   vix={**previous['vix'],'refreshError':vix.get('error')}
- result={'edition':str(TODAY),'retrievedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'stocks':stocks,'vix':vix}
+ if vix.get('date') and (TODAY-dt.date.fromisoformat(vix['date'])).days>7:vix['status']='stale'
+ if stocks==previous.get('stocks') and vix==previous.get('vix'):
+  print('No changed daily data; no publication needed');raise SystemExit(0)
+ result={'edition':str(TODAY),'retrievedAt':NOW.isoformat(),'stocks':stocks,'vix':vix}
  (ROOT/'market-data.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
  p=ROOT/'index.html';s=p.read_text()
- if '/* MARKET_START */' in s:
-  s=re.sub(r'/\* MARKET_START \*/.*?/\* MARKET_END \*/',lambda _: '/* MARKET_START */\nconst marketSnapshot='+json.dumps(result,ensure_ascii=False)+';\n/* MARKET_END */',s,flags=re.S);p.write_text(s)
+ s,count=re.subn(r'/\* MARKET_START \*/.*?/\* MARKET_END \*/',lambda _: '/* MARKET_START */\nconst marketSnapshot='+json.dumps(result,ensure_ascii=False)+';\n/* MARKET_END */',s,flags=re.S)
+ if count!=1:raise SystemExit('Expected exactly one embedded snapshot; refusing publication')
+ p.write_text(s)
  print('Coverage:',sum(x['status']=='ok' for x in stocks.values()),'/',len(stocks))
  for k,v in stocks.items():print(k,v.get('date'),v.get('close'),v.get('trend'),v.get('error',''))
  print('VIX',vix)

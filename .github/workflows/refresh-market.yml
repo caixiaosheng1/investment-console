@@ -1,0 +1,65 @@
+name: Refresh closing market data
+on:
+  schedule:
+    # Beijing 17:37 Mon-Fri: Asian/Australian closes.
+    - cron: '37 9 * * 1-5'
+    # Beijing 07:37 Tue-Sat: European/North American closes, both DST regimes.
+    - cron: '37 23 * * 1-5'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-market.yml'
+      - 'scripts/refresh_market.py'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: market-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify session boundaries and failure handling
+        run: python3 -m unittest discover -s tests -v
+      - name: Fetch completed daily sessions
+        run: python3 scripts/refresh_market.py
+      - name: Commit changed snapshots
+        id: snapshot
+        shell: bash
+        run: |
+          git add market-data.json index.html
+          if git diff --cached --quiet; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          else
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update completed closing market data'
+            git push origin HEAD:main
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      # GITHUB_TOKEN commits do not trigger another Pages build; deploy explicitly.
+      - name: Prepare static site
+        if: steps.snapshot.outputs.changed == 'true' || github.event_name == 'push'
+        run: |
+          mkdir -p _site
+          cp index.html archive-2026-10-05.html _site/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.snapshot.outputs.changed == 'true' || github.event_name == 'push'
+        with:
+          path: _site
+      - name: Publish updated console
+        id: deployment
+        if: steps.snapshot.outputs.changed == 'true' || github.event_name == 'push'
+        uses: actions/deploy-pages@v4
