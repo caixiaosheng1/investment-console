@@ -1,6 +1,6 @@
 {
   "edition": "2026-11-30",
-  "retrievedAt": "2026-11-30T14:03:11.669529+00:00",
+  "retrievedAt": "2026-11-30T14:05:08.905142+00:00",
   "stocks": {
     "600111": {
       "symbol": "600111.SS",
@@ -1989,8 +1989,7 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/600366.SS?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/600366.SS/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to query2.finance.yahoo.com:443"
+      "status": "ok"
     },
     "000795": {
       "symbol": "000795.SZ",
@@ -6410,8 +6409,7 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/SQM?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/SQM/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to query2.finance.yahoo.com:443"
+      "status": "ok"
     }
   },
   "vix": {
