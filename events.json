@@ -68,5 +68,15 @@
     "impact": "现货铀价与公司长协实现价分开跟踪，核电扩张仍需转化为订单和利润。",
     "caveat": "按10月30日披露日期计时，超过30天退出近期列表；本次直播不重置原公告日期。",
     "url": "https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3"
+  },
+  {
+    "code": "FNV",
+    "date": "2026-11-11",
+    "type": "progress",
+    "title": "现金流增长，但交付量仍需单独验证",
+    "fact": "Franco-Nevada三季报披露经营现金流4.292亿美元，同比增长23%；黄金当量销量同比下降6%。",
+    "impact": "价格、业务组合与交付量可能方向不同；新增权益与流金模式供比较，不单凭现金流增长判断买点。",
+    "caveat": "黄金当量包含不同商品的折算；统计期为第三季度，日期采用11月11日公告日。",
+    "url": "https://s201.q4cdn.com/345177888/files/content_files/FNV_News_Release_2026-11-11.pdf"
   }
 ]

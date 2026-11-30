@@ -43,5 +43,78 @@
       "长期铀缺口及现货报价仅为当时嘉宾假设，未作为当前行情"
     ],
     "sameSourceFamily": "Sprott与11月24日文章属于同一来源体系，重复不计独立验证"
+  },
+  {
+    "id": "garcia-transcript-2026-11-30",
+    "url": null,
+    "sourceDate": null,
+    "dateMeaning": "用户提供字幕；视频地址、发布日期与录制日未核实，不据感恩节问候推定日期",
+    "integratedAt": "2026-11-30",
+    "type": "用户提供的完整访谈字幕",
+    "speakers": [
+      "Michelle McCori 主持（字幕部分姓名有转写差异）",
+      "Charlie Garcia 嘉宾"
+    ],
+    "newThemes": [
+      "黄金PGI交易基础设施",
+      "黄金储备单位核对",
+      "黄金权益与流金模式",
+      "能源分红现金流检验",
+      "AI电力链盈利环节分化"
+    ],
+    "newCompanies": [
+      "FNV"
+    ],
+    "mergedThemes": [
+      "央行购金的一般配置逻辑",
+      "金银作为保险的个人观点",
+      "AI电力需求与稀土供应安全"
+    ],
+    "heldClaims": [
+      "2032年黄金支持货币与60%—70%概率为个人情景，无正式政策依据",
+      "40%黄金BRICS Unit不作为已实施共同货币",
+      "中国黄金储备24,435吨与SAFE官方约2,435吨不同，未确认音频原话，不直接判定嘉宾说错",
+      "非货币黄金进口290亿美元及占比未获海关原始口径验证；不视同央行购金",
+      "家族财富配置比例为嘉宾所述非独立审计样本，不用于普通投资者仓位",
+      "金价10000美元、银价200美元缺乏可复核模型与期限，不纳入本台目标价",
+      "美联储加息概率95%缺少报价时间与合约，待实际政策验证",
+      "BTC收益计算与年份口径不一致，不扩展本台加密资产预测"
+    ],
+    "verifiedSources": [
+      {
+        "claimId": "gold-pgi-20261124",
+        "date": "2026-11-24",
+        "url": "https://www.gold.org/download/file/21424/Wholesale_Digital_Gold_Pilot_Press_Release.pdf",
+        "decision": "新增已核实事件，试点不等于金本位或新增央行需求"
+      },
+      {
+        "claimId": "pboc-gold-202610",
+        "date": "2026-11-07",
+        "period": "2026-10",
+        "url": "https://www.safe.gov.cn/safe/2026/0206/27116.html",
+        "decision": "10月7830万盎司、9月7747万盎司；换算约2435.4吨及月增25.8吨"
+      },
+      {
+        "claimId": "brics-declaration-20260912",
+        "date": "2026-09-12",
+        "url": "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/",
+        "decision": "反向证据：声明讨论本币结算和跨境支付，不能据此认定已推出黄金支持共同货币"
+      },
+      {
+        "claimId": "fnv-q3-2026",
+        "date": "2026-11-11",
+        "url": "https://s201.q4cdn.com/345177888/files/content_files/FNV_News_Release_2026-11-11.pdf",
+        "decision": "核实公司模式与业绩，同时保留现金流增长及交付下降"
+      }
+    ],
+    "extendedResearch": {
+      "codes": [
+        "CEG",
+        "GEV",
+        "ETN",
+        "EQIX"
+      ],
+      "status": "业务定位核对，估值与公司级行情建档待研究；不是买入评级"
+    }
   }
 ]
