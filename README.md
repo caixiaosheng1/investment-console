@@ -41,3 +41,7 @@ GitHub Actions工作流 `.github/workflows/refresh-market.yml` 在UTC周一至�
 ## 11月30日访谈审阅
 
 Charlie Garcia用户字幕已审阅，原视频日期保留未核实。新增黄金PGI试点、官方储备单位核查、FNV权益与流金及现金流验证；白银仅有重复观点和无模型目标价，不增加看多结论。公司池27家，FNV接入收盘自动刷新。CEG、GEV、ETN、EQIX列延伸研究入口，业务核对与估值完成程度分别说明。
+
+## WRLG矿业案例
+
+用户提供的Paul Harris / Shane Williams访谈已按运营实绩、联合PFS预测与管理层观点拆分。新增WRLG（TSXV，行情WRLG.V），保留OTC代码差异，使用加拿大市场收盘数据。公司池28家；新增三条有公告日期的进展及风险，未将未来计划标为已实现。完整技术报告、融资交割与摊薄每股估值仍待后续核验。

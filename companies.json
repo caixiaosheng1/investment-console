@@ -466,5 +466,23 @@
       "白银"
     ],
     "origin": "garcia-transcript-2026-11-30"
+  },
+  {
+    "name": "West Red Lake Gold Mines",
+    "code": "WRLG",
+    "market": "加股 TSXV / 美股 OTC",
+    "part": "黄金矿山",
+    "element": "黄金",
+    "stage": "生产与爬坡",
+    "logic": "加拿大Madsen已生产并处于爬坡，拟以现有选厂加工Rowan卫星矿供料。属于矿山运营及扩建敞口，与FNV权益和流金模式不同。",
+    "watch": "稀释后实际入选品位、采矿与磨矿各自吨数、回收率、季度AISC和现金流；新增融资实际提款、再融资净额、Rowan许可及每股权益。",
+    "risk": "旧采区、劳动力、稀释与爬坡可能推高单位成本；新增供料依赖开发、许可和资金。项目NPV不是普通股估值，融资额度不是净可用资金。TSXV与OTC流动性及报价不同。",
+    "url": "https://westredlakegold.com/west-red-lake-gold-reports-q3-2026-financial-results-and-continued-positive-free-cash-flow/",
+    "date": "2026-11-30",
+    "basis": "三季度财务与运营公告；联合PFS摘要及附条件融资公告。访谈日期未核实。",
+    "themes": [
+      "黄金"
+    ],
+    "origin": "wrlg-transcript-2026-11-30"
   }
 ]

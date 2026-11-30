@@ -78,5 +78,35 @@
     "impact": "价格、业务组合与交付量可能方向不同；新增权益与流金模式供比较，不单凭现金流增长判断买点。",
     "caveat": "黄金当量包含不同商品的折算；统计期为第三季度，日期采用11月11日公告日。",
     "url": "https://s201.q4cdn.com/345177888/files/content_files/FNV_News_Release_2026-11-11.pdf"
+  },
+  {
+    "code": "WRLG",
+    "date": "2026-11-27",
+    "type": "risk",
+    "title": "实际成本与达产目标存在距离",
+    "fact": "公司三季度披露的AISC为US$3,985/盎司，不能用访谈中的达产成本判断替代当期成本。",
+    "impact": "先观察品位、交付和单位成本能否连续改善，再判断扩产能否形成可分配现金流。",
+    "caveat": "三季度统计，11月27日公告。AISC为非IFRS指标，不等于完整自由现金流或纯运营成本。",
+    "url": "https://westredlakegold.com/west-red-lake-gold-reports-q3-2026-financial-results-and-continued-positive-free-cash-flow/"
+  },
+  {
+    "code": "WRLG",
+    "date": "2026-11-04",
+    "type": "progress",
+    "title": "联合PFS提出卫星矿与选厂扩建路线",
+    "fact": "公司发布Madsen–Rowan联合预可研，提出未来分阶段供料及扩产安排。",
+    "impact": "是建设与盈利假设的研究入口，尚需工程、许可及融资兑现。",
+    "caveat": "PFS是项目预测；详细技术报告与假设仍需逐项复核，不是当前产量或股票目标价。",
+    "url": "https://westredlakegold.com/west-red-lake-gold-announces-integrated-pfs-delivering-c764-million-post-tax-npv-and-annual-gold-production-of-100000-ounces-once-rowan-enters-production/"
+  },
+  {
+    "code": "WRLG",
+    "date": "2026-11-02",
+    "type": "progress",
+    "title": "签署附条件融资条款，仍需核实交割和提款",
+    "fact": "公司披露与Gunvor/Centalion签署融资及包销条款，资金拟用于再融资及发展，须满足条件。",
+    "impact": "核对最终合同、债务偿还后可用现金、提款条件及担保对后续融资的影响。",
+    "caveat": "本次查阅的公告未证明全额到账；不把term sheet与已完成融资混同。",
+    "url": "https://westredlakegold.com/west-red-lake-gold-signs-us95-million-credit-facility-and-gold-offtake-agreement-with-centalion/"
   }
 ]

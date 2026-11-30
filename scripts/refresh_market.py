@@ -5,7 +5,7 @@ ROOT=pathlib.Path(__file__).resolve().parent.parent
 NOW=dt.datetime.now(dt.timezone.utc)
 TODAY=NOW.date() # quote cutoff only; never advances the research edition
 MAPPING={'600111':'600111.SS','600259':'600259.SS','000831':'000831.SZ','600392':'600392.SS','600549':'600549.SS','300748 / 06680':'300748.SZ','000970':'000970.SZ','300224':'300224.SZ','600366':'600366.SS','000795':'000795.SZ','002645':'002645.SZ','LYC':'LYC.AX','MP':'MP','NEO':'NEO.TO','ILU':'ILU.AX','UUUU / EFR':'UUUU','USAR':'USAR','ARA':'ARA.TO','600547':'600547.SS','600938':'600938.SS'}
-MAPPING.update({'FNV':'FNV','FCX': 'FCX', 'CCJ / CCO': 'CCJ', 'KAP': 'KAP.IL', 'ALB': 'ALB', 'PLS': 'PLS.AX', 'SQM': 'SQM'})
+MAPPING.update({'WRLG':'WRLG.V','FNV':'FNV','FCX': 'FCX', 'CCJ / CCO': 'CCJ', 'KAP': 'KAP.IL', 'ALB': 'ALB', 'PLS': 'PLS.AX', 'SQM': 'SQM'})
 def get(url):
  r=subprocess.run(['curl','-sS','-L','--fail','--retry','2','--retry-delay','3','--max-time','30','-A','Mozilla/5.0',url],capture_output=True,text=True)
  if r.returncode:raise ValueError(r.stderr.strip()[-180:])
@@ -14,7 +14,7 @@ def get(url):
 def closed_session(date, sym, meta):
  """Reject intraday bars; local exchange clocks handle DST and cross-market runs."""
  zone, hour, minute = ('America/New_York',16,30)
- for suffix, values in {'.SS':('Asia/Shanghai',15,30),'.SZ':('Asia/Shanghai',15,30),'.AX':('Australia/Sydney',17,0),'.TO':('America/Toronto',16,30),'.IL':('Europe/London',17,0)}.items():
+ for suffix, values in {'.SS':('Asia/Shanghai',15,30),'.SZ':('Asia/Shanghai',15,30),'.AX':('Australia/Sydney',17,0),'.TO':('America/Toronto',16,30),'.V':('America/Toronto',16,30),'.IL':('Europe/London',17,0)}.items():
   if sym.endswith(suffix):zone,hour,minute=values;break
  local=NOW.astimezone(ZoneInfo(zone))
  if date<local.date():return True

@@ -116,5 +116,63 @@
       ],
       "status": "业务定位核对，估值与公司级行情建档待研究；不是买入评级"
     }
+  },
+  {
+    "id": "wrlg-transcript-2026-11-30",
+    "url": null,
+    "sourceDate": null,
+    "dateMeaning": "用户提供Kitco Mining访谈字幕，原视频发布日期及录制日未核实；各公告保留原日期",
+    "integratedAt": "2026-11-30",
+    "type": "公司CEO访谈字幕与公司公告交叉核对",
+    "speakers": [
+      "Paul Harris 主持",
+      "Shane Williams · West Red Lake Gold总裁兼CEO"
+    ],
+    "newThemes": [
+      "黄金矿山爬坡与品位兑现",
+      "项目NPV与普通股价值",
+      "再融资净额与分阶段资金缺口",
+      "卫星矿供料及共用选厂风险"
+    ],
+    "newCompanies": [
+      "WRLG"
+    ],
+    "mergedThemes": [
+      "黄金价格方向不重复计为独立证据",
+      "延伸上一期FNV权益模式，新增直接矿山运营比较"
+    ],
+    "heldClaims": [
+      "字幕开头WRG按公司公告核为WRLG；行情使用WRLG.V，不混用OTC",
+      "十万盎司叙事不能覆盖完整矿寿命或替代当前产量",
+      "字幕NPV约七亿与正式公告数值不同，采用有日期公告且标明假设",
+      "达产AISC不能替代当季实际AISC；资源、采矿和入选品位不混比",
+      "字幕约700吨/日与公告磨矿量不同，采矿及磨矿分别核对",
+      "未来融资到账、技术报告完整假设及2027改善不视为既成事实"
+    ],
+    "verifiedSources": [
+      {
+        "claimId": "wrlg-q3-financial-2026",
+        "date": "2026-11-27",
+        "period": "2026Q3",
+        "url": "https://westredlakegold.com/west-red-lake-gold-reports-q3-2026-financial-results-and-continued-positive-free-cash-flow/"
+      },
+      {
+        "claimId": "wrlg-guidance-revision-2026",
+        "date": "2026-10-27",
+        "url": "https://westredlakegold.com/west-red-lake-gold-reports-q3-2026-production-and-continued-operational-momentum-at-the-madsen-mine/"
+      },
+      {
+        "claimId": "wrlg-integrated-pfs-2026",
+        "date": "2026-11-04",
+        "effectiveDate": "2026-09-01",
+        "url": "https://westredlakegold.com/west-red-lake-gold-announces-integrated-pfs-delivering-c764-million-post-tax-npv-and-annual-gold-production-of-100000-ounces-once-rowan-enters-production/"
+      },
+      {
+        "claimId": "wrlg-conditional-term-sheet",
+        "date": "2026-11-02",
+        "url": "https://westredlakegold.com/west-red-lake-gold-signs-us95-million-credit-facility-and-gold-offtake-agreement-with-centalion/"
+      }
+    ],
+    "assessment": "新增高执行风险矿业案例；默认关注权重3，非买入评级。公告与CEO同属公司来源，不计独立证据。"
   }
 ]
