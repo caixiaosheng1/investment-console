@@ -484,5 +484,25 @@
       "黄金"
     ],
     "origin": "wrlg-transcript-2026-11-30"
+  },
+  {
+    "name": "DPM Metals",
+    "code": "DPM",
+    "market": "加股 / 澳股",
+    "part": "黄金矿山",
+    "element": "黄金 / 白银 / 铜 / 锌铅",
+    "stage": "生产与爬坡",
+    "logic": "欧洲多金属矿业组合，含Chelopech与Vareš；已有经营现金流，另有Čoka Rakita等开发与铜金勘探项目。不是纯黄金或纯白银公司。",
+    "watch": "售出GEO口径AISC、资本化转费用化、股权激励的计量与兑现；Vareš可支付销售及回款、法律审查；资本分配与开发许可。",
+    "risk": "多金属折算和非GAAP指标影响比较；商业生产不等于满产。Vareš矿权及国有林地审查、开发延期和资源转储量风险，现金较充裕也不能直接证明股价低估。",
+    "url": "https://dpmmetals.com/news-media/news-releases/dpm-metals-reports-third-quarter-2026-financial-re-17850/",
+    "date": "2026-11-30",
+    "basis": "11月12日Q3公告与MD&A；Vareš商业生产公告；Čoka Rakita项目资料。访谈日期未核实。",
+    "themes": [
+      "黄金",
+      "白银",
+      "铜"
+    ],
+    "origin": "dpm-transcript-2026-11-30"
   }
 ]

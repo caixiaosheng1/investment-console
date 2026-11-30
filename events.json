@@ -108,5 +108,25 @@
     "impact": "核对最终合同、债务偿还后可用现金、提款条件及担保对后续融资的影响。",
     "caveat": "本次查阅的公告未证明全额到账；不把term sheet与已完成融资混同。",
     "url": "https://westredlakegold.com/west-red-lake-gold-signs-us95-million-credit-facility-and-gold-offtake-agreement-with-centalion/"
+  },
+  {
+    "code": "DPM",
+    "date": "2026-11-12",
+    "type": "progress",
+    "title": "季度披露显示经营现金与资本回报，仍需核对用途",
+    "fact": "三季报披露现金、经营现金流与回购安排，并更新Vareš及开发项目进展。",
+    "impact": "建立成熟经营与增长再投资的比较对象，重点看未来资金用途与每股回报。",
+    "caveat": "现金、未提款额度和公司定义自由现金流分开；授权回购不等于实际完成金额。",
+    "url": "https://dpmmetals.com/news-media/news-releases/dpm-metals-reports-third-quarter-2026-financial-re-17850/"
+  },
+  {
+    "code": "DPM",
+    "date": "2026-11-12",
+    "type": "risk",
+    "title": "AISC口径与资本化转换影响成本比较",
+    "fact": "集团披露的AISC按售出黄金当量盎司计算；Vareš转商业生产后，部分成本由资本化转为当期指标内费用。",
+    "impact": "同时核对采矿效率、分母折算、股权激励和现金支出，不能将全部上涨归为一次性项目。",
+    "caveat": "本事件日期为季报日；历史法律审查另按原发生及披露日期记录，不重置为本期利空。",
+    "url": "https://dpmmetals.com/news-media/news-releases/dpm-metals-reports-third-quarter-2026-financial-re-17850/"
   }
 ]

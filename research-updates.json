@@ -174,5 +174,76 @@
       }
     ],
     "assessment": "新增高执行风险矿业案例；默认关注权重3，非买入评级。公告与CEO同属公司来源，不计独立证据。"
+  },
+  {
+    "id": "dpm-transcript-2026-11-30",
+    "url": null,
+    "sourceDate": null,
+    "dateMeaning": "用户提供Paul Harris / David Rae访谈字幕；原视频发布日期未核实。所有公告和历史研究单独标日。",
+    "integratedAt": "2026-11-30",
+    "type": "公司访谈字幕与公告/MD&A核对",
+    "speakers": [
+      "Paul Harris 主持",
+      "David Rae · DPM Metals CEO（字幕Ray按官网核正）"
+    ],
+    "newThemes": [
+      "白银矿山供给与销售兑现",
+      "多金属GEO及AISC比较口径",
+      "资本化转费用化及激励费用",
+      "现金与回购、开发投资的分配",
+      "欧洲政策与许可风险分开"
+    ],
+    "newCompanies": [
+      "DPM"
+    ],
+    "mergedThemes": [
+      "黄金看多一般观点不增加独立证据",
+      "扩产与每股价值框架沿用WRLG和FNV，补充多金属经营模式"
+    ],
+    "heldClaims": [
+      "低成本第一四分位及行业均值缺乏同一时间和口径的全行业验证，不作为公司排名",
+      "每吨节省30美元、银产量超过430万盎司属管理层表述，不能不区分处理、产出、可支付销售和预测",
+      "AISC不能直接与WRLG黄金盎司成本比值排名；股权激励不能全部视为无现金后果",
+      "Čoka Rakita每盎司644美元来自历史FS，不是当前集团成本；低成本需同时验证许可、资本及税收假设",
+      "2亿美元回购授权与实际执行、探索费用预算、单项成本必须按日期核对",
+      "铜金发现可持续数十至百年属于远期叙事，缺资源/储量/经济研究前不计已批准产能",
+      "电力报价字幕缺币种及MWh单位，不自动转成现行合同电价"
+    ],
+    "verifiedSources": [
+      {
+        "claimId": "dpm-q3-2026",
+        "date": "2026-11-12",
+        "period": "2026Q3",
+        "url": "https://dpmmetals.com/news-media/news-releases/dpm-metals-reports-third-quarter-2026-financial-re-17850/"
+      },
+      {
+        "claimId": "dpm-q3-methodology",
+        "date": "2026-11-12",
+        "url": "https://dpmmetals.com/site/assets/files/19289/q3_2026_mda.pdf"
+      },
+      {
+        "claimId": "vares-commercial-2026",
+        "date": "2026-08-17",
+        "effectiveDate": "2026-08-10",
+        "url": "https://dpmmetals.com/news-media/news-releases/dpm-metals-announces-commercial-production-at-vare-15406/"
+      },
+      {
+        "claimId": "coka-rakita-study",
+        "sourceDate": "2025-11-26",
+        "url": "https://dpmmetals.com/assets/development/coka-rakita/",
+        "decision": "旧研究参数按原期保留，当前许可风险另查11月材料"
+      },
+      {
+        "claimId": "dpm-nov-presentation",
+        "date": "2026-11-13",
+        "url": "https://dpmmetals.com/site/assets/files/19299/111326_third_quarter_webcast.pdf"
+      },
+      {
+        "claimId": "loma-larga-historical-risk",
+        "url": "https://dpmmetals.com/site/assets/files/18906/2025_aif_final.pdf",
+        "decision": "历史许可事项，不以新访谈重置事件日期"
+      }
+    ],
+    "assessment": "新增成熟经营与多金属组合案例，默认研究权重3，非低估或买入评级；公司CEO、公告和MD&A不算独立来源确认。"
   }
 ]
