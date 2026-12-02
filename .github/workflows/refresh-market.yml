@@ -1,10 +1,8 @@
 name: Refresh closing market data
 on:
   schedule:
-    # Beijing 17:37 Mon-Fri: Asian/Australian closes.
-    - cron: '37 9 * * 1-5'
-    # Beijing 07:37 Tue-Sat: European/North American closes, both DST regimes.
-    - cron: '37 23 * * 1-5'
+    # Every 8 hours; Beijing 07:37, 15:37 and 23:37 daily.
+    - cron: '37 7,15,23 * * *'
   workflow_dispatch:
   push:
     branches: [main]
