@@ -1,6 +1,6 @@
 {
   "edition": "2026-12-02",
-  "retrievedAt": "2026-12-02T14:51:47.771437+00:00",
+  "retrievedAt": "2026-12-02T14:57:42.857339+00:00",
   "stocks": {
     "600111": {
       "symbol": "600111.SS",
@@ -884,8 +884,7 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/600392.SS?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/600392.SS/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to query2.finance.yahoo.com:443"
+      "status": "ok"
     },
     "600549": {
       "symbol": "600549.SS",
@@ -6410,8 +6409,7 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/KAP.IL?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/KAP.IL/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to query2.finance.yahoo.com:443"
+      "status": "ok"
     },
     "ALB": {
       "symbol": "ALB",
