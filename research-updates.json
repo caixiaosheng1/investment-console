@@ -245,5 +245,83 @@
       }
     ],
     "assessment": "新增成熟经营与多金属组合案例，默认研究权重3，非低估或买入评级；公司CEO、公告和MD&A不算独立来源确认。"
+  },
+  {
+    "id": "electrum-transcript-2026-12-02",
+    "url": null,
+    "sourceDate": null,
+    "dateMeaning": "用户提供Paul Harris / Thomas Kaplan访谈字幕；会议年份已知，视频发布及录制日未核实。后续披露另按原日期核对。",
+    "integratedAt": "2026-12-02",
+    "type": "控股投资人访谈及上市公司、监管材料复核",
+    "speakers": [
+      "Paul Harris 主持",
+      "Thomas S. Kaplan · Electrum负责人及相关公司重要股东/董事"
+    ],
+    "newThemes": [
+      "银矿IPO及开发阶段分层",
+      "银当量资源与勘探目标分开",
+      "锑精炼、自供原料与委托加工",
+      "全股权益整合与每股价值",
+      "有许可与最终建设决定分开"
+    ],
+    "newCompanies": [
+      "NG",
+      "SSMR",
+      "SIND"
+    ],
+    "mergedThemes": [
+      "长期看多金银、稀缺及高倍收益叙事不增加独立证据",
+      "沿用WRLG开发融资及DPM资源/生产口径框架，补充新公司事实"
+    ],
+    "heldClaims": [
+      "88%长期复合回报及多次百倍收益未获完整审计与现金流序列支持",
+      "最高品位、最大新发现及处理份额未获同口径全球数据验证，不作为排名",
+      "Sunshine字幕称储量与SEC未报告证实/概略储量不同；不把资源/历史品位称作当前储量",
+      "Sinda八亿盎司包括银当量资源及概念勘探目标，不是可采白银储量",
+      "Donlin历史AISC及130万盎司预期不当作当前实绩；最新BFS待验证",
+      "各国对美投资总额不等于对Donlin有约束力的项目贷款承诺",
+      "政府资金可以获得、不需要股权融资及终生不卖等属于持仓方判断，不作确定融资与退出假设",
+      "中国银锑加工份额、太阳能份额及金银目标价缺口径，不纳入本台供需结论"
+    ],
+    "verifiedSources": [
+      {
+        "claimId": "ng-consolidation-completed",
+        "date": "2026-12-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1173420/000110465926133121/tm2630730d9_ex99-1.htm",
+        "decision": "后于访谈叙事的新事实；完成100%整合与上市安排，但不推导项目融资已完成"
+      },
+      {
+        "claimId": "donlin-seis-regulator",
+        "url": "https://www.permits.performance.gov/proj/donlin-gold-project/supplemental-environmental-impact-statement-eis",
+        "decision": "监管流程仍进行，目标日期不等于获批承诺"
+      },
+      {
+        "claimId": "donlin-public-comment-window",
+        "url": "https://donlingoldseis.com/",
+        "decision": "征求意见已结束，修正字幕仍将开始或进行中的时态"
+      },
+      {
+        "claimId": "ssmr-2026q3",
+        "period": "2026Q3",
+        "dateMeaning": "报告签署日11月12日，非本次整理日",
+        "url": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026073381/ssmr-20260930.htm"
+      },
+      {
+        "claimId": "ssmr-infill-completed",
+        "date": "2026-11-05",
+        "url": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026070509/a261105_ssmrxdownshaftdril.htm"
+      },
+      {
+        "claimId": "sind-2026q3",
+        "date": "2026-11-02",
+        "url": "https://investors.sinda.mx/English/news/news-details/2026/Sinda-Ltd--Reports-Third-Quarter-2026-Results-Highlighting-Continued-Drilling-Success-and-Notable-Progress-Toward-the-Caracol-Exploration-Decline/default.aspx"
+      },
+      {
+        "claimId": "sind-fresnillo-placement",
+        "effectiveDate": "2026-07-27",
+        "url": "https://investors.sinda.mx/English/news/news-details/2026/CORRECTING-and-REPLACING-Sinda-Ltd--Announces-Closing-of-Concurrent-Placement-with-Strategic-Partner-Fresnillo-plc-/default.aspx"
+      }
+    ],
+    "assessment": "新增开发与重启研究池，默认权重3；控股投资人、公司公告不算独立多方背书。"
   }
 ]

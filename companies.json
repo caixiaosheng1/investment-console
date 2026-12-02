@@ -504,5 +504,61 @@
       "铜"
     ],
     "origin": "dpm-transcript-2026-11-30"
+  },
+  {
+    "name": "NOVAGOLD",
+    "code": "NG",
+    "market": "美股 NYSE",
+    "part": "勘探与开发",
+    "element": "黄金",
+    "stage": "建设与开发",
+    "logic": "Donlin Gold开发敞口；12月1日公告完成100%权益整合，并在12月2日起转至NYSE交易。项目仍推进可研、许可和融资，尚非生产矿山。",
+    "watch": "最终交易股数与每股权益、2027年BFS、SEIS官方进展、建设资本与融资条件、最终投资决定。",
+    "risk": "取得全部项目权益亦承担相应资金需求；全股交易扩大股份分母。历史成本和资源规模不能直接推算当前利润，转板期间须核对行情序列。",
+    "url": "https://www.sec.gov/Archives/edgar/data/1173420/000110465926133121/tm2630730d9_ex99-1.htm",
+    "basis": "12月1日交易完成及上市安排公告；监管SEIS进度",
+    "themes": [
+      "黄金"
+    ],
+    "date": "2026-12-02",
+    "origin": "electrum-transcript-2026-12-02"
+  },
+  {
+    "name": "Sunshine Silver Mining & Refining",
+    "code": "SSMR",
+    "market": "美股 NYSE",
+    "part": "矿山与冶炼开发",
+    "element": "白银 / 锑 / 铜",
+    "stage": "重启与研究",
+    "logic": "推进爱达荷Sunshine矿重启，并评估银铜精炼与潜在锑精炼设施。矿山、选厂和精炼商业可行性应分别验证，尚未形成当前生产现金流。",
+    "watch": "矿山资源更新、重启可研与投资决定；选厂、精炼单项资本及许可；锑原料、回收率、产品规格和委托加工经济性。",
+    "risk": "SEC季报未报告证实或概略矿产储量；资源、历史设施及许可不等于重启就绪。矿山及精炼仍需研究和资金，不能采用不用再融资的绝对说法。",
+    "url": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026073381/ssmr-20260930.htm",
+    "basis": "2026Q3 Form 10-Q及11月5日钻探公告",
+    "themes": [
+      "白银",
+      "锑"
+    ],
+    "date": "2026-12-02",
+    "origin": "electrum-transcript-2026-12-02"
+  },
+  {
+    "name": "Sinda",
+    "code": "SIND",
+    "market": "美股 NYSE",
+    "part": "勘探与开发",
+    "element": "白银 / 黄金",
+    "stage": "勘探与研究",
+    "logic": "墨西哥银金勘探开发公司；已上市并有Fresnillo少数股权投资，推进钻探、资源升级及勘探斜坡道，不是已投产银矿。",
+    "watch": "银当量资源类别与更新、勘探目标转资源比例、冶金与可支付金属、斜坡道预算和许可、现金消耗及控制股东治理。",
+    "risk": "勘探目标不是资源或储量；银当量不是纯白银吨数。大股东或产业方投资不保证收购、建设、盈利或少数股东回报。",
+    "url": "https://investors.sinda.mx/English/news/news-details/2026/Sinda-Ltd--Reports-Third-Quarter-2026-Results-Highlighting-Continued-Drilling-Success-and-Notable-Progress-Toward-the-Caracol-Exploration-Decline/default.aspx",
+    "basis": "11月2日Q3更新及Fresnillo私募完成公告",
+    "themes": [
+      "白银",
+      "黄金"
+    ],
+    "date": "2026-12-02",
+    "origin": "electrum-transcript-2026-12-02"
   }
 ]

@@ -128,5 +128,35 @@
     "impact": "同时核对采矿效率、分母折算、股权激励和现金支出，不能将全部上涨归为一次性项目。",
     "caveat": "本事件日期为季报日；历史法律审查另按原发生及披露日期记录，不重置为本期利空。",
     "url": "https://dpmmetals.com/news-media/news-releases/dpm-metals-reports-third-quarter-2026-financial-re-17850/"
+  },
+  {
+    "code": "NG",
+    "date": "2026-12-01",
+    "type": "progress",
+    "title": "Donlin全股权益整合完成，开发融资仍待兑现",
+    "fact": "NOVAGOLD公告完成收购剩余Donlin权益，并安排12月2日起NYSE上市交易。",
+    "impact": "项目治理与上市主体发生变化，需按交易后摊薄股数重算每股权益。",
+    "caveat": "完成资产交易不等于矿山开工或已获项目融资；BFS、许可和建设决定分别验证。",
+    "url": "https://www.sec.gov/Archives/edgar/data/1173420/000110465926133121/tm2630730d9_ex99-1.htm"
+  },
+  {
+    "code": "SSMR",
+    "date": "2026-11-05",
+    "type": "progress",
+    "title": "填充钻探完成，进入资源和可研验证阶段",
+    "fact": "公司公告完成5万米填充钻探，结果拟支持后续资源估算和矿山重启研究。",
+    "impact": "提高资源置信度的步骤，后续看可采性、稀释、资本和许可，而非只看最高品位。",
+    "caveat": "钻探里程碑不等于已形成矿产储量、投资决定或当期产量。",
+    "url": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026070509/a261105_ssmrxdownshaftdril.htm"
+  },
+  {
+    "code": "SIND",
+    "date": "2026-11-02",
+    "type": "progress",
+    "title": "资源升级与勘探斜坡道推进，仍为开发前阶段",
+    "fact": "季度更新披露钻探和场地准备进度，继续规划资源更新及勘探斜坡道工作。",
+    "impact": "跟踪资源类别、地下验证及资金消耗，不能提前计入生产销售。",
+    "caveat": "事件按11月2日原公告计时，超过30天不再显示为近期催化。",
+    "url": "https://investors.sinda.mx/English/news/news-details/2026/Sinda-Ltd--Reports-Third-Quarter-2026-Results-Highlighting-Continued-Drilling-Success-and-Notable-Progress-Toward-the-Caracol-Exploration-Decline/default.aspx"
   }
 ]
