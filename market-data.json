@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-04",
-  "retrievedAt": "2026-12-04T22:42:12.503750+00:00",
+  "edition": "2026-12-05",
+  "retrievedAt": "2026-12-05T04:42:09.678247+00:00",
   "stocks": {
     "600111": {
       "symbol": "600111.SS",
@@ -6409,7 +6409,8 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/KAP.IL?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/KAP.IL/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok"
+      "status": "ok",
+      "refreshError": "Source returned older data; retained newer close"
     },
     "ALB": {
       "symbol": "ALB",
@@ -7076,9 +7077,9 @@
     }
   },
   "vix": {
-    "date": "2026-12-03",
-    "close": 18.46,
-    "changePoints": 0.08,
+    "date": "2026-12-04",
+    "close": 21.67,
+    "changePoints": 3.21,
     "source": "Cboe官方历史日线",
     "url": "https://www.cboe.com/tradable-products/vix/",
     "csvUrl": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
