@@ -1,4 +1,4 @@
-"""Fetch dated public daily snapshots. Run from repository root. Never invent missing prices."""
+"""Fetch timestamped regular-session quotes and completed daily trend snapshots. Run from repository root. Never invent missing prices."""
 import argparse,concurrent.futures,csv,datetime as dt,io,json,math,pathlib,re,subprocess,statistics,urllib.parse
 from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(__file__).resolve().parent.parent
@@ -26,10 +26,40 @@ def closed_session(date, sym, meta):
   return NOW>=dt.datetime.fromtimestamp(end,dt.timezone.utc)+dt.timedelta(minutes=30)
  return True
 
+def latest_quote(meta, sym):
+ """A provider regular-session quote, never a fabricated or undated live price."""
+ try:
+  price=meta.get('regularMarketPrice'); stamp=meta.get('regularMarketTime')
+  if isinstance(price,bool) or not isinstance(price,(int,float)) or not math.isfinite(price) or price<=0:raise ValueError('Invalid latest price')
+  if isinstance(stamp,bool) or not isinstance(stamp,(int,float)) or not math.isfinite(stamp) or stamp<=0:raise ValueError('Missing quote timestamp')
+  time=dt.datetime.fromtimestamp(stamp,dt.timezone.utc)
+  if time>NOW+dt.timedelta(minutes=5) or time.date()>TODAY:raise ValueError('Future quote timestamp')
+  period=meta.get('currentTradingPeriod',{}).get('regular',{})
+  start,end=period.get('start'),period.get('end')
+  session='regular' if start and end and start<=NOW.timestamp()<end else 'outside_regular' if start and end else 'unknown'
+  return {'price':price,'time':time.isoformat(),'fetchedAt':NOW.isoformat(),'currency':meta.get('currency',''),'sessionAtFetch':session,'status':'ok','source':'Yahoo Finance 常规交易时段报价','quoteUrl':'https://finance.yahoo.com/quote/'+urllib.parse.quote(sym)+'/','delayNote':'数据源可能延迟；不含盘前盘后，每4小时抓取一次。'}
+ except (ValueError,TypeError,OverflowError,OSError) as e:return {'status':'missing','error':str(e)}
+
+def merge_previous(current,old):
+ """Retain older successful values separately for quotes and closing trends."""
+ merged=current.copy()
+ if old.get('date') and old['date']<=str(TODAY) and (current['status']=='missing' or current.get('date','')<old['date']):
+  merged={**old,'latest':current.get('latest',{'status':'missing'}),'refreshError':current.get('error','Source returned older daily data'),'status':'stale' if (TODAY-dt.date.fromisoformat(old['date'])).days>7 else 'ok'}
+ new=current.get('latest',{'status':'missing'}); prior=old.get('latest',{})
+ if prior.get('time') and (new.get('status')=='missing' or new.get('time','')<prior['time']) and dt.datetime.fromisoformat(prior['time']).date()<=TODAY:
+  merged['latest']={**prior,'refreshError':new.get('error','Source returned an older quote'),'lastAttemptAt':NOW.isoformat()}
+ return merged
+
 def calculate(code,sym):
  url='https://query2.finance.yahoo.com/v8/finance/chart/'+urllib.parse.quote(sym)+'?range=3mo&interval=1d'
  try:
-  raw=get(url);d=json.loads(raw)['chart']['result'][0];q=d['indicators']['quote'][0];adj=d['indicators'].get('adjclose',[{}])[0].get('adjclose',q['close'])
+  try:raw=get(url)
+  except ValueError:raw=get(url.replace('query2.','query1.'))
+  d=json.loads(raw)['chart']['result'][0]
+ except Exception as e:return code,{'symbol':sym,'status':'missing','error':str(e),'latest':{'status':'missing','error':str(e)},'quoteUrl':'https://finance.yahoo.com/quote/'+urllib.parse.quote(sym)+'/'}
+ latest=latest_quote(d.get('meta',{}),sym)
+ try:
+  q=d['indicators']['quote'][0];adj=d['indicators'].get('adjclose',[{}])[0].get('adjclose',q['close'])
   rows=[]
   tz=ZoneInfo(d['meta']['exchangeTimezoneName']) if d['meta'].get('exchangeTimezoneName') else dt.timezone(dt.timedelta(seconds=d['meta'].get('gmtoffset',0)))
   for i,t in enumerate(d['timestamp']):
@@ -43,10 +73,10 @@ def calculate(code,sym):
   prices=[r['adjusted'] for r in rows];last=prices[-1];ma20=sum(prices[-20:])/20;r20=(last/prices[-21]-1)*100
   trend='上涨' if r20>=5 and last>ma20 else '下跌' if r20<=-5 and last<ma20 else '震荡'
   ret=[math.log(prices[i]/prices[i-1]) for i in range(len(prices)-20,len(prices))]
-  result={'symbol':sym,'currency':d['meta']['currency'],'date':rows[-1]['date'],'close':round(rows[-1]['close'],4),'change1d':round((last/prices[-2]-1)*100,2),'change5d':round((last/prices[-6]-1)*100,2),'change20d':round(r20,2),'ma20':round(ma20,4),'fromMA20':round((last/ma20-1)*100,2),'drawdown20':round((last/max(prices[-20:])-1)*100,2),'volatility20':round(statistics.stdev(ret)*math.sqrt(252)*100,2),'trend':trend,'series':rows[-40:],'source':'Yahoo Finance 日线','sourceUrl':url,'quoteUrl':'https://finance.yahoo.com/quote/'+urllib.parse.quote(sym)+'/history/','basis':'收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。','status':'ok'}
+  result={'latest':latest,'symbol':sym,'currency':d['meta']['currency'],'date':rows[-1]['date'],'close':round(rows[-1]['close'],4),'change1d':round((last/prices[-2]-1)*100,2),'change5d':round((last/prices[-6]-1)*100,2),'change20d':round(r20,2),'ma20':round(ma20,4),'fromMA20':round((last/ma20-1)*100,2),'drawdown20':round((last/max(prices[-20:])-1)*100,2),'volatility20':round(statistics.stdev(ret)*math.sqrt(252)*100,2),'trend':trend,'series':rows[-40:],'source':'Yahoo Finance 日线','sourceUrl':url,'quoteUrl':'https://finance.yahoo.com/quote/'+urllib.parse.quote(sym)+'/history/','basis':'收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。','status':'ok'}
   if (TODAY-dt.date.fromisoformat(result['date'])).days>7:result['status']='stale'
   return code,result
- except Exception as e:return code,{'symbol':sym,'status':'missing','error':str(e),'quoteUrl':'https://finance.yahoo.com/quote/'+urllib.parse.quote(sym)+'/history/'}
+ except Exception as e:return code,{'latest':latest,'symbol':sym,'status':'missing','error':str(e),'quoteUrl':'https://finance.yahoo.com/quote/'+urllib.parse.quote(sym)+'/history/'}
 
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('--as-of',default=str(TODAY),help='Quote cutoff YYYY-MM-DD (default: current UTC date)');args=parser.parse_args();TODAY=dt.date.fromisoformat(args.as_of)
@@ -59,18 +89,15 @@ if __name__=='__main__':
   last,prev=rows[-1],rows[-2]
   vix={'date':str(dt.datetime.strptime(last['DATE'],'%m/%d/%Y').date()),'close':float(last['CLOSE']),'changePoints':round(float(last['CLOSE'])-float(prev['CLOSE']),2),'source':'Cboe官方历史日线','url':'https://www.cboe.com/tradable-products/vix/','csvUrl':'https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv','status':'ok'}
  except Exception as e:vix={'status':'missing','error':str(e)}
- successful=sum(q['status']!='missing' for q in stocks.values())
+ successful=sum(q['status']!='missing' or q.get('latest',{}).get('status')=='ok' for q in stocks.values())
  if not successful:raise SystemExit('All equity sources failed; keep the published snapshot unchanged')
- for code,q in stocks.items():
-  old=previous.get('stocks',{}).get(code,{})
-  if old.get('date') and old['date']<=str(TODAY) and (q['status']=='missing' or q.get('date','')<old['date']):
-   stocks[code]={**old,'refreshError':q.get('error','Source returned older data; retained newer close'),'status':'stale' if (TODAY-dt.date.fromisoformat(old['date'])).days>7 else 'ok'}
+ stocks={code:merge_previous(q,previous.get('stocks',{}).get(code,{})) for code,q in stocks.items()}
  if vix['status']=='missing' and previous.get('vix',{}).get('date'):
   vix={**previous['vix'],'refreshError':vix.get('error')}
  if vix.get('date') and (TODAY-dt.date.fromisoformat(vix['date'])).days>7:vix['status']='stale'
  if stocks==previous.get('stocks') and vix==previous.get('vix'):
-  print('No changed daily data; no publication needed');raise SystemExit(0)
- result={'edition':str(TODAY),'retrievedAt':NOW.isoformat(),'stocks':stocks,'vix':vix}
+  print('No changed quotes or daily data; no publication needed');raise SystemExit(0)
+ result={'edition':str(TODAY),'retrievedAt':NOW.isoformat(),'quoteIntervalHours':4,'stocks':stocks,'vix':vix}
  (ROOT/'market-data.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
  p=ROOT/'index.html';s=p.read_text()
  s,count=re.subn(r'/\* MARKET_START \*/.*?/\* MARKET_END \*/',lambda _: '/* MARKET_START */\nconst marketSnapshot='+json.dumps(result,ensure_ascii=False)+';\n/* MARKET_END */',s,flags=re.S)

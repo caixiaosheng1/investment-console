@@ -57,4 +57,36 @@ class ClosingDataTests(unittest.TestCase):
   self.assertEqual(q['status'],'missing')
   self.assertNotIn('close',q)
 
+class LatestQuoteTests(unittest.TestCase):
+ at=ClosingDataTests.at
+ def test_quote_does_not_turn_intraday_into_close(self):
+  self.at('2026-12-07T15:30:00+00:00')
+  days=[dt.date(2026,10,20)+dt.timedelta(days=i) for i in range(49)]
+  days=[d for d in days if d.weekday()<5]
+  ts=[int(dt.datetime.combine(d,dt.time(15),dt.timezone.utc).timestamp()) for d in days]
+  prices=list(range(100,100+len(ts)));prices[-1]=999
+  meta={'currency':'USD','exchangeTimezoneName':'America/New_York','regularMarketPrice':999,'regularMarketTime':int(refresh.NOW.timestamp())}
+  raw={'chart':{'result':[{'meta':meta,'timestamp':ts,'indicators':{'quote':[{'close':prices}],'adjclose':[{'adjclose':prices}]}}]}}
+  with patch.object(refresh,'get',return_value=json.dumps(raw)):
+   _,q=refresh.calculate('MP','MP')
+  self.assertEqual(q['latest']['price'],999)
+  self.assertEqual(q['date'],'2026-12-04')
+  self.assertLess(q['close'],999)
+
+ def test_reject_undated_future_and_nonfinite_quotes(self):
+  self.at('2026-12-07T15:30:00+00:00')
+  for meta in [{'regularMarketPrice':12}, {'regularMarketPrice':float('nan'),'regularMarketTime':refresh.NOW.timestamp()}, {'regularMarketPrice':12,'regularMarketTime':refresh.NOW.timestamp()+3600}]:
+   self.assertEqual(refresh.latest_quote(meta,'MP')['status'],'missing')
+
+ def test_independent_quote_and_close_failure_retention(self):
+  self.at('2026-12-07T15:30:00+00:00')
+  old={'date':'2026-12-04','close':10,'status':'ok','latest':{'price':11,'time':'2026-12-04T20:00:00+00:00','status':'ok'}}
+  current={'status':'missing','error':'No daily bars','latest':{'price':12,'time':'2026-12-07T15:25:00+00:00','status':'ok'}}
+  merged=refresh.merge_previous(current,old)
+  self.assertEqual(merged['close'],10);self.assertEqual(merged['latest']['price'],12)
+  current={'status':'ok','date':'2026-12-07','close':12,'latest':{'status':'missing','error':'Missing time'}}
+  merged=refresh.merge_previous(current,old)
+  self.assertEqual(merged['close'],12);self.assertEqual(merged['latest']['time'],old['latest']['time'])
+  self.assertIn('refreshError',merged['latest'])
+
 if __name__=='__main__':unittest.main()

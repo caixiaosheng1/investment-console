@@ -1,8 +1,8 @@
-name: Refresh closing market data
+name: Refresh market quotes
 on:
   schedule:
-    # Every 8 hours; Beijing 07:37, 15:37 and 23:37 daily.
-    - cron: '37 7,15,23 * * *'
+    # Every 4 hours; Beijing 03:37, 07:37, 11:37, 15:37, 19:37, 23:37.
+    - cron: '37 3,7,11,15,19,23 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -30,7 +30,7 @@ jobs:
           python-version: '3.12'
       - name: Verify session boundaries and failure handling
         run: python3 -m unittest discover -s tests -v
-      - name: Fetch completed daily sessions
+      - name: Fetch latest quotes and completed daily sessions
         run: python3 scripts/refresh_market.py
       - name: Commit changed snapshots
         id: snapshot
@@ -42,7 +42,7 @@ jobs:
           else
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Update completed closing market data'
+            git commit -m 'Update latest quotes and completed daily trends'
             git push origin HEAD:main
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
