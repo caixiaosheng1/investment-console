@@ -1,13 +1,13 @@
 {
   "edition": "2026-12-07",
-  "retrievedAt": "2026-12-07T15:24:43.060956+00:00",
+  "retrievedAt": "2026-12-07T15:27:01.872689+00:00",
   "quoteIntervalHours": 4,
   "stocks": {
     "600111": {
       "latest": {
         "price": 33.29,
         "time": "2026-12-07T07:00:02+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -239,7 +239,7 @@
       "latest": {
         "price": 51.4,
         "time": "2026-12-07T07:00:02+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -471,7 +471,7 @@
       "latest": {
         "price": 42.03,
         "time": "2026-12-07T07:04:39+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -703,7 +703,7 @@
       "latest": {
         "price": 14.11,
         "time": "2026-12-07T07:00:01+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -935,7 +935,7 @@
       "latest": {
         "price": 32.24,
         "time": "2026-12-07T07:00:01+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1167,7 +1167,7 @@
       "latest": {
         "price": 23.15,
         "time": "2026-12-07T07:04:25+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1399,7 +1399,7 @@
       "latest": {
         "price": 8.61,
         "time": "2026-12-07T07:04:36+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1631,7 +1631,7 @@
       "latest": {
         "price": 11.55,
         "time": "2026-12-07T07:04:28+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1863,7 +1863,7 @@
       "latest": {
         "price": 8.96,
         "time": "2026-12-07T07:00:02+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2095,7 +2095,7 @@
       "latest": {
         "price": 7.6,
         "time": "2026-12-07T07:04:15+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2327,7 +2327,7 @@
       "latest": {
         "price": 11.6,
         "time": "2026-12-07T07:04:15+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2559,7 +2559,7 @@
       "latest": {
         "price": 14.29,
         "time": "2026-12-07T05:10:22+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2789,9 +2789,9 @@
     },
     "MP": {
       "latest": {
-        "price": 38.35,
-        "time": "2026-12-07T15:24:47+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 38.31,
+        "time": "2026-12-07T15:27:00+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -3021,9 +3021,9 @@
     },
     "NEO": {
       "latest": {
-        "price": 24.89,
-        "time": "2026-12-07T15:23:40+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 25.12,
+        "time": "2026-12-07T15:26:51+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CAD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -3255,7 +3255,7 @@
       "latest": {
         "price": 5.91,
         "time": "2026-12-07T05:10:22+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3485,9 +3485,9 @@
     },
     "UUUU / EFR": {
       "latest": {
-        "price": 5.55,
-        "time": "2026-12-07T15:24:50+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 5.56,
+        "time": "2026-12-07T15:27:00+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -3717,9 +3717,9 @@
     },
     "USAR": {
       "latest": {
-        "price": 6.86,
-        "time": "2026-12-07T15:24:47+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 6.84,
+        "time": "2026-12-07T15:27:00+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -3950,8 +3950,8 @@
     "ARA": {
       "latest": {
         "price": 2.3,
-        "time": "2026-12-07T15:24:23+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "time": "2026-12-07T15:26:59+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CAD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -4183,7 +4183,7 @@
       "latest": {
         "price": 24.05,
         "time": "2026-12-07T07:00:00+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4415,7 +4415,7 @@
       "latest": {
         "price": 30.24,
         "time": "2026-12-07T07:00:01+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4645,9 +4645,9 @@
     },
     "NG": {
       "latest": {
-        "price": 5.385,
-        "time": "2026-12-07T15:24:40+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 5.395,
+        "time": "2026-12-07T15:26:45+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -4877,9 +4877,9 @@
     },
     "SSMR": {
       "latest": {
-        "price": 14.18,
-        "time": "2026-12-07T15:23:05+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 14.14,
+        "time": "2026-12-07T15:26:35+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -5111,7 +5111,7 @@
       "latest": {
         "price": 11.24,
         "time": "2026-12-07T15:20:08+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -5341,9 +5341,9 @@
     },
     "DPM": {
       "latest": {
-        "price": 48.33,
-        "time": "2026-12-07T15:24:43+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 48.38,
+        "time": "2026-12-07T15:26:43+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CAD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -5575,7 +5575,7 @@
       "latest": {
         "price": 0.42,
         "time": "2026-12-07T15:08:52+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "CAD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -5805,9 +5805,9 @@
     },
     "FNV": {
       "latest": {
-        "price": 268.55,
-        "time": "2026-12-07T15:24:00+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 268.33,
+        "time": "2026-12-07T15:27:00+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -6037,9 +6037,9 @@
     },
     "FCX": {
       "latest": {
-        "price": 52.86,
-        "time": "2026-12-07T15:24:53+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 52.895,
+        "time": "2026-12-07T15:26:53+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -6269,9 +6269,9 @@
     },
     "CCJ / CCO": {
       "latest": {
-        "price": 64.435,
-        "time": "2026-12-07T15:24:47+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 64.455,
+        "time": "2026-12-07T15:26:47+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -6501,9 +6501,9 @@
     },
     "KAP": {
       "latest": {
-        "price": 57.0,
-        "time": "2026-12-07T15:09:27+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 56.7,
+        "time": "2026-12-07T15:11:22+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -6733,9 +6733,9 @@
     },
     "ALB": {
       "latest": {
-        "price": 82.93,
-        "time": "2026-12-07T15:24:51+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 82.94,
+        "time": "2026-12-07T15:25:06+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
@@ -6967,7 +6967,7 @@
       "latest": {
         "price": 2.65,
         "time": "2026-12-07T05:10:22+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -7197,9 +7197,9 @@
     },
     "SQM": {
       "latest": {
-        "price": 47.83,
-        "time": "2026-12-07T15:23:32+00:00",
-        "fetchedAt": "2026-12-07T15:24:43.060956+00:00",
+        "price": 47.98,
+        "time": "2026-12-07T15:26:54+00:00",
+        "fetchedAt": "2026-12-07T15:27:01.872689+00:00",
         "currency": "USD",
         "sessionAtFetch": "regular",
         "status": "ok",
