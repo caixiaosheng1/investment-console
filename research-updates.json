@@ -323,5 +323,43 @@
       }
     ],
     "assessment": "新增开发与重启研究池，默认权重3；控股投资人、公司公告不算独立多方背书。"
+  },
+  {
+    "id": "uranium-pressure-2026-12-10",
+    "url": "https://sprottetfs.com/insights/uranium-miners-under-pressure-what-s-changed-and-what-hasnt/",
+    "sourceDate": "2026-11-30",
+    "integratedAt": "2026-12-10",
+    "recordedAt": null,
+    "speakers": [
+      "Thalia Hayden",
+      "Steve Schoffstall"
+    ],
+    "newThemes": [
+      "资金压力与经营风险分开",
+      "递增长协上下限与实现售价分开",
+      "净申赎不证明资金迁移或底部"
+    ],
+    "newCompanies": [],
+    "mergedThemes": [
+      "核电需求增长、矿山开发周期、合同交付框架；同一发行方不增加独立证据数量"
+    ],
+    "heldClaims": [
+      "流动性是唯一下跌原因、股票已低估及短期必修复未证明",
+      "矿股/现货涨跌与历史反弹缺可比基准及截止日",
+      "反应堆数量、韩国招标、未来覆盖率及基金流向未独立重建"
+    ],
+    "verifiedSources": [
+      {
+        "url": "https://www.cameco.com/media/news/cameco-reports-2026-third-quarter-results",
+        "sourceDate": "2026-10-30",
+        "decision": "停修、成本和Westinghouse同比因素不可一并归为流动性"
+      },
+      {
+        "url": "https://www.cameco.com/sites/default/files/documents/CCO-transcript-2026-Q3-call.pdf",
+        "sourceDate": "2026-10-30",
+        "decision": "递增上下限、较小合同量及未来交付，不是当期实现价"
+      }
+    ],
+    "assessment": "保持32家公司、研究权重及4小时报价配置；未将旧公告重置成近期催化。"
   }
 ]
