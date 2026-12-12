@@ -361,5 +361,34 @@
       }
     ],
     "assessment": "保持32家公司、研究权重及4小时报价配置；未将旧公告重置成近期催化。"
+  },
+  {
+    "id": "ria-channel-sources-2026-12-12",
+    "url": "https://www.riachannel.com/",
+    "sourceDate": null,
+    "integratedAt": "2026-12-12",
+    "type": "研究来源与活动议程",
+    "newCompanies": [],
+    "candidateSources": [
+      {
+        "provider": "Global X",
+        "topic": "能源与关键矿物",
+        "dateLabel": "介绍页 2026.06.11",
+        "url": "https://www.riachannel.com/global-x-on-energy-critical-minerals-diversification-in-an-age-of-uncertainty/"
+      },
+      {
+        "provider": "Aberdeen",
+        "topic": "大宗商品展望",
+        "dateLabel": "活动 2026.09.24",
+        "url": "https://www.riachannel.com/commodities-in-focus-opportunities-in-a-shifting-global-landscape-aberdeen-investments-9-24-26/"
+      },
+      {
+        "provider": "Gemcorp",
+        "topic": "商品流通融资",
+        "dateLabel": "活动 2026.10.08",
+        "url": "https://www.riachannel.com/the-income-opportunity-behind-global-commodities-gemcorp-capital-10-8-26/"
+      }
+    ],
+    "assessment": "根据公开议程收录三条待研究线索。原机构观点按证据去重，实物商品贸易融资优先跟踪。"
   }
 ]
