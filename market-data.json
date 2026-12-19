@@ -1,13 +1,13 @@
 {
-  "edition": "2026-12-18",
-  "retrievedAt": "2026-12-18T23:01:53.022741+00:00",
+  "edition": "2026-12-19",
+  "retrievedAt": "2026-12-19T02:35:05.467662+00:00",
   "quoteIntervalHours": 4,
   "stocks": {
     "600111": {
       "latest": {
         "price": 32.87,
         "time": "2026-12-18T07:00:00+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -239,7 +239,7 @@
       "latest": {
         "price": 55.2,
         "time": "2026-12-18T07:00:01+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -471,7 +471,7 @@
       "latest": {
         "price": 43.25,
         "time": "2026-12-18T07:04:51+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -703,7 +703,7 @@
       "latest": {
         "price": 14.1,
         "time": "2026-12-18T07:00:00+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -935,7 +935,7 @@
       "latest": {
         "price": 33.9,
         "time": "2026-12-18T07:00:02+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1167,7 +1167,7 @@
       "latest": {
         "price": 24.27,
         "time": "2026-12-18T07:04:46+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1399,7 +1399,7 @@
       "latest": {
         "price": 9.13,
         "time": "2026-12-18T07:04:42+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1631,7 +1631,7 @@
       "latest": {
         "price": 14.69,
         "time": "2026-12-18T07:04:04+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1863,7 +1863,7 @@
       "latest": {
         "price": 9.48,
         "time": "2026-12-18T07:00:02+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2095,7 +2095,7 @@
       "latest": {
         "price": 8.05,
         "time": "2026-12-18T07:04:30+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2327,7 +2327,7 @@
       "latest": {
         "price": 11.98,
         "time": "2026-12-18T07:04:03+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2559,7 +2559,7 @@
       "latest": {
         "price": 15.16,
         "time": "2026-12-18T05:10:06+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2791,7 +2791,7 @@
       "latest": {
         "price": 35.11,
         "time": "2026-12-18T21:00:03+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3023,7 +3023,7 @@
       "latest": {
         "price": 26.05,
         "time": "2026-12-18T21:00:00+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3035,209 +3035,209 @@
       "currency": "CAD",
       "date": "2026-12-18",
       "close": 26.05,
-      "change1d": -1.92,
-      "change5d": 4.12,
-      "change20d": 25.48,
-      "ma20": 24.8335,
-      "fromMA20": 4.9,
-      "drawdown20": -4.89,
-      "volatility20": 56.94,
+      "change1d": -1.55,
+      "change5d": 4.51,
+      "change20d": 25.96,
+      "ma20": 24.7449,
+      "fromMA20": 5.27,
+      "drawdown20": -4.53,
+      "volatility20": 56.69,
       "trend": "上涨",
       "series": [
         {
           "date": "2026-10-26",
           "close": 24.450000762939453,
-          "adjusted": 24.450000762939453
+          "adjusted": 24.35794448852539
         },
         {
           "date": "2026-10-27",
           "close": 25.860000610351562,
-          "adjusted": 25.860000610351562
+          "adjusted": 25.762636184692383
         },
         {
           "date": "2026-10-28",
           "close": 26.479999542236328,
-          "adjusted": 26.479999542236328
+          "adjusted": 26.380300521850586
         },
         {
           "date": "2026-10-29",
           "close": 25.920000076293945,
-          "adjusted": 25.920000076293945
+          "adjusted": 25.822410583496094
         },
         {
           "date": "2026-10-30",
           "close": 24.530000686645508,
-          "adjusted": 24.530000686645508
+          "adjusted": 24.437644958496094
         },
         {
           "date": "2026-11-02",
           "close": 24.739999771118164,
-          "adjusted": 24.739999771118164
+          "adjusted": 24.646852493286133
         },
         {
           "date": "2026-11-03",
           "close": 26.020000457763672,
-          "adjusted": 26.020000457763672
+          "adjusted": 25.922033309936523
         },
         {
           "date": "2026-11-04",
           "close": 24.700000762939453,
-          "adjusted": 24.700000762939453
+          "adjusted": 24.607004165649414
         },
         {
           "date": "2026-11-05",
           "close": 23.93000030517578,
-          "adjusted": 23.93000030517578
+          "adjusted": 23.839902877807617
         },
         {
           "date": "2026-11-06",
           "close": 24.899999618530273,
-          "adjusted": 24.899999618530273
+          "adjusted": 24.806249618530273
         },
         {
           "date": "2026-11-09",
           "close": 26.219999313354492,
-          "adjusted": 26.219999313354492
+          "adjusted": 26.121280670166016
         },
         {
           "date": "2026-11-10",
           "close": 26.190000534057617,
-          "adjusted": 26.190000534057617
+          "adjusted": 26.091394424438477
         },
         {
           "date": "2026-11-11",
           "close": 26.43000030517578,
-          "adjusted": 26.43000030517578
+          "adjusted": 26.330490112304688
         },
         {
           "date": "2026-11-12",
           "close": 25.510000228881836,
-          "adjusted": 25.510000228881836
+          "adjusted": 25.41395378112793
         },
         {
           "date": "2026-11-13",
           "close": 25.420000076293945,
-          "adjusted": 25.420000076293945
+          "adjusted": 25.32429313659668
         },
         {
           "date": "2026-11-16",
           "close": 23.68000030517578,
-          "adjusted": 23.68000030517578
+          "adjusted": 23.590843200683594
         },
         {
           "date": "2026-11-17",
           "close": 23.56999969482422,
-          "adjusted": 23.56999969482422
+          "adjusted": 23.481258392333984
         },
         {
           "date": "2026-11-18",
           "close": 23.149999618530273,
-          "adjusted": 23.149999618530273
+          "adjusted": 23.06283950805664
         },
         {
           "date": "2026-11-19",
           "close": 22.59000015258789,
-          "adjusted": 22.59000015258789
+          "adjusted": 22.504947662353516
         },
         {
           "date": "2026-11-20",
           "close": 20.760000228881836,
-          "adjusted": 20.760000228881836
+          "adjusted": 20.68183708190918
         },
         {
           "date": "2026-11-23",
           "close": 21.8799991607666,
-          "adjusted": 21.8799991607666
+          "adjusted": 21.79762077331543
         },
         {
           "date": "2026-11-24",
           "close": 21.34000015258789,
-          "adjusted": 21.34000015258789
+          "adjusted": 21.259654998779297
         },
         {
           "date": "2026-11-25",
           "close": 22.239999771118164,
-          "adjusted": 22.239999771118164
+          "adjusted": 22.156265258789062
         },
         {
           "date": "2026-11-26",
           "close": 22.979999542236328,
-          "adjusted": 22.979999542236328
+          "adjusted": 22.893478393554688
         },
         {
           "date": "2026-11-27",
           "close": 24.1299991607666,
-          "adjusted": 24.1299991607666
+          "adjusted": 24.039148330688477
         },
         {
           "date": "2026-11-30",
           "close": 25.3700008392334,
-          "adjusted": 25.3700008392334
+          "adjusted": 25.27448081970215
         },
         {
           "date": "2026-12-01",
           "close": 27.139999389648438,
-          "adjusted": 27.139999389648438
+          "adjusted": 27.03781509399414
         },
         {
           "date": "2026-12-02",
           "close": 27.040000915527344,
-          "adjusted": 27.040000915527344
+          "adjusted": 26.938194274902344
         },
         {
           "date": "2026-12-03",
           "close": 27.389999389648438,
-          "adjusted": 27.389999389648438
+          "adjusted": 27.286874771118164
         },
         {
           "date": "2026-12-04",
           "close": 26.06999969482422,
-          "adjusted": 26.06999969482422
+          "adjusted": 25.971845626831055
         },
         {
           "date": "2026-12-07",
           "close": 24.760000228881836,
-          "adjusted": 24.760000228881836
+          "adjusted": 24.666778564453125
         },
         {
           "date": "2026-12-08",
           "close": 24.489999771118164,
-          "adjusted": 24.489999771118164
+          "adjusted": 24.397794723510742
         },
         {
           "date": "2026-12-09",
           "close": 25.040000915527344,
-          "adjusted": 25.040000915527344
+          "adjusted": 24.945724487304688
         },
         {
           "date": "2026-12-10",
           "close": 24.56999969482422,
-          "adjusted": 24.56999969482422
+          "adjusted": 24.477493286132812
         },
         {
           "date": "2026-12-11",
           "close": 25.020000457763672,
-          "adjusted": 25.020000457763672
+          "adjusted": 24.925798416137695
         },
         {
           "date": "2026-12-14",
           "close": 24.709999084472656,
-          "adjusted": 24.709999084472656
+          "adjusted": 24.61696434020996
         },
         {
           "date": "2026-12-15",
           "close": 24.989999771118164,
-          "adjusted": 24.989999771118164
+          "adjusted": 24.895912170410156
         },
         {
           "date": "2026-12-16",
           "close": 24.899999618530273,
-          "adjusted": 24.899999618530273
+          "adjusted": 24.806249618530273
         },
         {
           "date": "2026-12-17",
           "close": 26.559999465942383,
-          "adjusted": 26.559999465942383
+          "adjusted": 26.459999084472656
         },
         {
           "date": "2026-12-18",
@@ -3255,7 +3255,7 @@
       "latest": {
         "price": 6.08,
         "time": "2026-12-18T05:10:07+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3487,7 +3487,7 @@
       "latest": {
         "price": 5.91,
         "time": "2026-12-18T21:00:00+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3719,7 +3719,7 @@
       "latest": {
         "price": 5.09,
         "time": "2026-12-18T21:00:01+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3951,7 +3951,7 @@
       "latest": {
         "price": 2.04,
         "time": "2026-12-18T21:00:00+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4183,7 +4183,7 @@
       "latest": {
         "price": 25.05,
         "time": "2026-12-18T07:00:02+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4415,7 +4415,7 @@
       "latest": {
         "price": 29.79,
         "time": "2026-12-18T07:00:00+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4647,7 +4647,7 @@
       "latest": {
         "price": 5.13,
         "time": "2026-12-18T21:00:02+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4879,7 +4879,7 @@
       "latest": {
         "price": 13.43,
         "time": "2026-12-18T21:00:02+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5111,7 +5111,7 @@
       "latest": {
         "price": 12.5,
         "time": "2026-12-18T21:01:12+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5343,7 +5343,7 @@
       "latest": {
         "price": 44.02,
         "time": "2026-12-18T21:00:01+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5575,7 +5575,7 @@
       "latest": {
         "price": 0.37,
         "time": "2026-12-18T21:00:00+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5807,7 +5807,7 @@
       "latest": {
         "price": 250.27,
         "time": "2026-12-18T21:00:03+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6039,7 +6039,7 @@
       "latest": {
         "price": 50.89,
         "time": "2026-12-18T21:02:48+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6271,7 +6271,7 @@
       "latest": {
         "price": 67.8,
         "time": "2026-12-18T21:00:02+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6503,7 +6503,7 @@
       "latest": {
         "price": 55.5,
         "time": "2026-12-18T16:35:13+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6729,13 +6729,14 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/KAP.IL?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/KAP.IL/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok"
+      "status": "ok",
+      "refreshError": "Source returned older daily data"
     },
     "ALB": {
       "latest": {
         "price": 81.28,
         "time": "2026-12-18T21:00:03+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6747,209 +6748,209 @@
       "currency": "USD",
       "date": "2026-12-18",
       "close": 81.28,
-      "change1d": -1.07,
-      "change5d": 3.4,
-      "change20d": -1.99,
-      "ma20": 81.3275,
-      "fromMA20": -0.06,
-      "drawdown20": -5.22,
-      "volatility20": 43.18,
+      "change1d": -0.57,
+      "change5d": 3.92,
+      "change20d": -1.5,
+      "ma20": 80.9419,
+      "fromMA20": 0.42,
+      "drawdown20": -4.75,
+      "volatility20": 43.06,
       "trend": "震荡",
       "series": [
         {
           "date": "2026-10-23",
           "close": 93.66999816894531,
-          "adjusted": 93.66999816894531
+          "adjusted": 93.20256042480469
         },
         {
           "date": "2026-10-26",
           "close": 93.41999816894531,
-          "adjusted": 93.41999816894531
+          "adjusted": 92.95380401611328
         },
         {
           "date": "2026-10-27",
           "close": 98.95999908447266,
-          "adjusted": 98.95999908447266
+          "adjusted": 98.4661636352539
         },
         {
           "date": "2026-10-28",
           "close": 96.95999908447266,
-          "adjusted": 96.95999908447266
+          "adjusted": 96.47614288330078
         },
         {
           "date": "2026-10-29",
           "close": 93.2699966430664,
-          "adjusted": 93.2699966430664
+          "adjusted": 92.80455017089844
         },
         {
           "date": "2026-10-30",
           "close": 91.0,
-          "adjusted": 91.0
+          "adjusted": 90.54588317871094
         },
         {
           "date": "2026-11-02",
           "close": 90.55999755859375,
-          "adjusted": 90.55999755859375
+          "adjusted": 90.10807800292969
         },
         {
           "date": "2026-11-03",
           "close": 90.19000244140625,
-          "adjusted": 90.19000244140625
+          "adjusted": 89.73992919921875
         },
         {
           "date": "2026-11-04",
           "close": 94.97000122070312,
-          "adjusted": 94.97000122070312
+          "adjusted": 94.4960708618164
         },
         {
           "date": "2026-11-05",
           "close": 98.37000274658203,
-          "adjusted": 98.37000274658203
+          "adjusted": 97.87911224365234
         },
         {
           "date": "2026-11-06",
           "close": 99.25,
-          "adjusted": 99.25
+          "adjusted": 98.75471496582031
         },
         {
           "date": "2026-11-09",
           "close": 99.12000274658203,
-          "adjusted": 99.12000274658203
+          "adjusted": 98.6253662109375
         },
         {
           "date": "2026-11-10",
           "close": 94.93000030517578,
-          "adjusted": 94.93000030517578
+          "adjusted": 94.4562759399414
         },
         {
           "date": "2026-11-11",
           "close": 95.97000122070312,
-          "adjusted": 95.97000122070312
+          "adjusted": 95.49108123779297
         },
         {
           "date": "2026-11-12",
           "close": 94.8499984741211,
-          "adjusted": 94.8499984741211
+          "adjusted": 94.37667083740234
         },
         {
           "date": "2026-11-13",
           "close": 93.52999877929688,
-          "adjusted": 93.52999877929688
+          "adjusted": 93.0632553100586
         },
         {
           "date": "2026-11-16",
           "close": 88.16000366210938,
-          "adjusted": 88.16000366210938
+          "adjusted": 87.72006225585938
         },
         {
           "date": "2026-11-17",
           "close": 87.66999816894531,
-          "adjusted": 87.66999816894531
+          "adjusted": 87.23249816894531
         },
         {
           "date": "2026-11-18",
           "close": 85.81999969482422,
-          "adjusted": 85.81999969482422
+          "adjusted": 85.39173126220703
         },
         {
           "date": "2026-11-19",
           "close": 82.93000030517578,
-          "adjusted": 82.93000030517578
+          "adjusted": 82.51615905761719
         },
         {
           "date": "2026-11-20",
           "close": 79.69999694824219,
-          "adjusted": 79.69999694824219
+          "adjusted": 79.3022689819336
         },
         {
           "date": "2026-11-23",
           "close": 82.58000183105469,
-          "adjusted": 82.58000183105469
+          "adjusted": 82.16790771484375
         },
         {
           "date": "2026-11-24",
           "close": 80.62999725341797,
-          "adjusted": 80.62999725341797
+          "adjusted": 80.22763061523438
         },
         {
           "date": "2026-11-25",
           "close": 81.5,
-          "adjusted": 81.5
+          "adjusted": 81.09329223632812
         },
         {
           "date": "2026-11-27",
           "close": 82.93000030517578,
-          "adjusted": 82.93000030517578
+          "adjusted": 82.51615905761719
         },
         {
           "date": "2026-11-30",
           "close": 82.44999694824219,
-          "adjusted": 82.44999694824219
+          "adjusted": 82.0385513305664
         },
         {
           "date": "2026-12-01",
           "close": 83.1500015258789,
-          "adjusted": 83.1500015258789
+          "adjusted": 82.73506164550781
         },
         {
           "date": "2026-12-02",
           "close": 83.70999908447266,
-          "adjusted": 83.70999908447266
+          "adjusted": 83.2922592163086
         },
         {
           "date": "2026-12-03",
           "close": 85.76000213623047,
-          "adjusted": 85.76000213623047
+          "adjusted": 85.33203887939453
         },
         {
           "date": "2026-12-04",
           "close": 84.76000213623047,
-          "adjusted": 84.76000213623047
+          "adjusted": 84.33702850341797
         },
         {
           "date": "2026-12-07",
           "close": 84.41999816894531,
-          "adjusted": 84.41999816894531
+          "adjusted": 83.99871826171875
         },
         {
           "date": "2026-12-08",
           "close": 79.70999908447266,
-          "adjusted": 79.70999908447266
+          "adjusted": 79.31222534179688
         },
         {
           "date": "2026-12-09",
           "close": 81.83999633789062,
-          "adjusted": 81.83999633789062
+          "adjusted": 81.43159484863281
         },
         {
           "date": "2026-12-10",
           "close": 78.16000366210938,
-          "adjusted": 78.16000366210938
+          "adjusted": 77.76996612548828
         },
         {
           "date": "2026-12-11",
           "close": 78.61000061035156,
-          "adjusted": 78.61000061035156
+          "adjusted": 78.21771240234375
         },
         {
           "date": "2026-12-14",
           "close": 78.18000030517578,
-          "adjusted": 78.18000030517578
+          "adjusted": 77.78986358642578
         },
         {
           "date": "2026-12-15",
           "close": 76.7699966430664,
-          "adjusted": 76.7699966430664
+          "adjusted": 76.38689422607422
         },
         {
           "date": "2026-12-16",
           "close": 78.25,
-          "adjusted": 78.25
+          "adjusted": 77.85951232910156
         },
         {
           "date": "2026-12-17",
           "close": 82.16000366210938,
-          "adjusted": 82.16000366210938
+          "adjusted": 81.75
         },
         {
           "date": "2026-12-18",
@@ -6967,7 +6968,7 @@
       "latest": {
         "price": 2.68,
         "time": "2026-12-18T05:10:07+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -7199,7 +7200,7 @@
       "latest": {
         "price": 48.19,
         "time": "2026-12-18T21:00:03+00:00",
-        "fetchedAt": "2026-12-18T23:01:53.022741+00:00",
+        "fetchedAt": "2026-12-19T02:35:05.467662+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -7429,9 +7430,9 @@
     }
   },
   "vix": {
-    "date": "2026-12-17",
-    "close": 20.38,
-    "changePoints": -3.39,
+    "date": "2026-12-18",
+    "close": 17.39,
+    "changePoints": -2.99,
     "source": "Cboe官方历史日线",
     "url": "https://www.cboe.com/tradable-products/vix/",
     "csvUrl": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
