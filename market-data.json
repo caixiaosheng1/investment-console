@@ -1,13 +1,13 @@
 {
   "edition": "2026-12-24",
-  "retrievedAt": "2026-12-24T17:55:32.752077+00:00",
+  "retrievedAt": "2026-12-24T23:44:32.066563+00:00",
   "quoteIntervalHours": 4,
   "stocks": {
     "600111": {
       "latest": {
         "price": 34.73,
         "time": "2026-12-24T07:00:02+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -233,14 +233,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/600111.SS?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/600111.SS/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "600259": {
       "latest": {
         "price": 54.02,
         "time": "2026-12-24T07:00:00+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -466,14 +465,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/600259.SS?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/600259.SS/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "000831": {
       "latest": {
         "price": 40.95,
         "time": "2026-12-24T07:04:57+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -699,14 +697,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/000831.SZ?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/000831.SZ/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "600392": {
       "latest": {
         "price": 14.23,
         "time": "2026-12-24T07:00:00+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -932,14 +929,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/600392.SS?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/600392.SS/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "600549": {
       "latest": {
         "price": 33.38,
         "time": "2026-12-24T07:00:01+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1165,14 +1161,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/600549.SS?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/600549.SS/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "300748 / 06680": {
       "latest": {
         "price": 26.47,
         "time": "2026-12-24T07:04:01+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1398,14 +1393,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/300748.SZ?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/300748.SZ/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "000970": {
       "latest": {
         "price": 9.68,
         "time": "2026-12-24T07:04:18+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1631,14 +1625,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/000970.SZ?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/000970.SZ/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "300224": {
       "latest": {
         "price": 15.35,
         "time": "2026-12-24T07:04:07+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1864,14 +1857,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/300224.SZ?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/300224.SZ/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "600366": {
       "latest": {
         "price": 10.25,
         "time": "2026-12-24T07:00:02+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2097,14 +2089,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/600366.SS?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/600366.SS/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "000795": {
       "latest": {
         "price": 10.62,
         "time": "2026-12-24T07:04:12+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2330,14 +2321,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/000795.SZ?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/000795.SZ/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "002645": {
       "latest": {
         "price": 12.31,
         "time": "2026-12-24T07:04:12+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2563,14 +2553,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/002645.SZ?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/002645.SZ/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "LYC": {
       "latest": {
         "price": 16.11,
         "time": "2026-12-24T03:18:28+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2800,11 +2789,11 @@
     },
     "MP": {
       "latest": {
-        "price": 41.523,
-        "time": "2026-12-24T17:55:30+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 41.56,
+        "time": "2026-12-24T18:00:02+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/MP/",
@@ -2812,22 +2801,17 @@
       },
       "symbol": "MP",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 40.08,
-      "change1d": -1.84,
-      "change5d": 23.25,
-      "change20d": 11.61,
-      "ma20": 36.9315,
-      "fromMA20": 8.53,
-      "drawdown20": -4.16,
-      "volatility20": 77.66,
+      "date": "2026-12-24",
+      "close": 41.56,
+      "change1d": 3.69,
+      "change5d": 25.18,
+      "change20d": 17.73,
+      "ma20": 37.2445,
+      "fromMA20": 11.59,
+      "drawdown20": -0.62,
+      "volatility20": 77.91,
       "trend": "上涨",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 41.060001373291016,
-          "adjusted": 41.060001373291016
-        },
         {
           "date": "2026-10-29",
           "close": 41.63999938964844,
@@ -3022,6 +3006,11 @@
           "date": "2026-12-23",
           "close": 40.08000183105469,
           "adjusted": 40.08000183105469
+        },
+        {
+          "date": "2026-12-24",
+          "close": 41.560001373291016,
+          "adjusted": 41.560001373291016
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -3032,11 +3021,11 @@
     },
     "NEO": {
       "latest": {
-        "price": 28.34,
-        "time": "2026-12-24T17:55:23+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 28.0,
+        "time": "2026-12-24T18:00:00+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CAD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/NEO.TO/",
@@ -3044,22 +3033,17 @@
       },
       "symbol": "NEO.TO",
       "currency": "CAD",
-      "date": "2026-12-23",
-      "close": 29.61,
-      "change1d": 0.89,
-      "change5d": 19.37,
-      "change20d": 33.64,
-      "ma20": 25.7277,
-      "fromMA20": 15.09,
-      "drawdown20": 0.0,
-      "volatility20": 66.4,
+      "date": "2026-12-24",
+      "close": 28.0,
+      "change1d": -5.44,
+      "change5d": 5.82,
+      "change20d": 22.31,
+      "ma20": 25.9831,
+      "fromMA20": 7.76,
+      "drawdown20": -5.44,
+      "volatility20": 70.5,
       "trend": "上涨",
       "series": [
-        {
-          "date": "2026-10-29",
-          "close": 25.920000076293945,
-          "adjusted": 25.822410583496094
-        },
         {
           "date": "2026-10-30",
           "close": 24.530000686645508,
@@ -3254,6 +3238,11 @@
           "date": "2026-12-23",
           "close": 29.610000610351562,
           "adjusted": 29.610000610351562
+        },
+        {
+          "date": "2026-12-24",
+          "close": 28.0,
+          "adjusted": 28.0
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -3266,7 +3255,7 @@
       "latest": {
         "price": 6.38,
         "time": "2026-12-24T03:15:00+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3496,11 +3485,11 @@
     },
     "UUUU / EFR": {
       "latest": {
-        "price": 6.745,
-        "time": "2026-12-24T17:55:28+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 6.75,
+        "time": "2026-12-24T18:00:00+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/UUUU/",
@@ -3508,22 +3497,17 @@
       },
       "symbol": "UUUU",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 6.55,
-      "change1d": 7.55,
-      "change5d": 27.43,
-      "change20d": 27.68,
-      "ma20": 5.7535,
-      "fromMA20": 13.84,
+      "date": "2026-12-24",
+      "close": 6.75,
+      "change1d": 3.05,
+      "change5d": 20.97,
+      "change20d": 29.56,
+      "ma20": 5.8305,
+      "fromMA20": 15.77,
       "drawdown20": 0.0,
-      "volatility20": 79.85,
+      "volatility20": 80.09,
       "trend": "上涨",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 8.390000343322754,
-          "adjusted": 8.390000343322754
-        },
         {
           "date": "2026-10-29",
           "close": 8.229999542236328,
@@ -3718,6 +3702,11 @@
           "date": "2026-12-23",
           "close": 6.550000190734863,
           "adjusted": 6.550000190734863
+        },
+        {
+          "date": "2026-12-24",
+          "close": 6.75,
+          "adjusted": 6.75
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -3728,11 +3717,11 @@
     },
     "USAR": {
       "latest": {
-        "price": 6.01,
-        "time": "2026-12-24T17:55:32+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 6.095,
+        "time": "2026-12-24T18:00:00+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/USAR/",
@@ -3740,22 +3729,17 @@
       },
       "symbol": "USAR",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 5.82,
-      "change1d": 4.3,
-      "change5d": 30.49,
-      "change20d": -12.87,
-      "ma20": 6.261,
-      "fromMA20": -7.04,
-      "drawdown20": -28.5,
-      "volatility20": 128.43,
+      "date": "2026-12-24",
+      "close": 6.095,
+      "change1d": 4.73,
+      "change5d": 23.13,
+      "change20d": -7.51,
+      "ma20": 6.2363,
+      "fromMA20": -2.26,
+      "drawdown20": -25.12,
+      "volatility20": 129.76,
       "trend": "下跌",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 10.479999542236328,
-          "adjusted": 10.479999542236328
-        },
         {
           "date": "2026-10-29",
           "close": 10.520000457763672,
@@ -3950,6 +3934,11 @@
           "date": "2026-12-23",
           "close": 5.820000171661377,
           "adjusted": 5.820000171661377
+        },
+        {
+          "date": "2026-12-24",
+          "close": 6.09499979019165,
+          "adjusted": 6.09499979019165
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -3960,11 +3949,11 @@
     },
     "ARA": {
       "latest": {
-        "price": 2.73,
-        "time": "2026-12-24T17:55:03+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 2.71,
+        "time": "2026-12-24T18:00:00+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CAD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/ARA.TO/",
@@ -3972,22 +3961,17 @@
       },
       "symbol": "ARA.TO",
       "currency": "CAD",
-      "date": "2026-12-23",
-      "close": 2.69,
-      "change1d": 22.83,
-      "change5d": 34.5,
-      "change20d": 28.71,
-      "ma20": 2.201,
-      "fromMA20": 22.22,
+      "date": "2026-12-24",
+      "close": 2.71,
+      "change1d": 0.74,
+      "change5d": 28.44,
+      "change20d": 14.35,
+      "ma20": 2.218,
+      "fromMA20": 22.18,
       "drawdown20": 0.0,
-      "volatility20": 104.21,
+      "volatility20": 95.25,
       "trend": "上涨",
       "series": [
-        {
-          "date": "2026-10-29",
-          "close": 2.5399999618530273,
-          "adjusted": 2.5399999618530273
-        },
         {
           "date": "2026-10-30",
           "close": 2.3399999141693115,
@@ -4182,6 +4166,11 @@
           "date": "2026-12-23",
           "close": 2.690000057220459,
           "adjusted": 2.690000057220459
+        },
+        {
+          "date": "2026-12-24",
+          "close": 2.7100000381469727,
+          "adjusted": 2.7100000381469727
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -4194,7 +4183,7 @@
       "latest": {
         "price": 24.47,
         "time": "2026-12-24T07:00:00+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4420,14 +4409,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/600547.SS?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/600547.SS/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "600938": {
       "latest": {
         "price": 30.43,
         "time": "2026-12-24T07:00:00+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4653,16 +4641,15 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/600938.SS?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/600938.SS/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "NG": {
       "latest": {
-        "price": 5.0,
-        "time": "2026-12-24T17:55:21+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 4.98,
+        "time": "2026-12-24T18:00:02+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/NG/",
@@ -4670,22 +4657,17 @@
       },
       "symbol": "NG",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 5.05,
-      "change1d": 2.23,
-      "change5d": 1.61,
-      "change20d": -2.32,
-      "ma20": 5.1545,
-      "fromMA20": -2.03,
-      "drawdown20": -7.34,
-      "volatility20": 72.32,
+      "date": "2026-12-24",
+      "close": 4.98,
+      "change1d": -1.39,
+      "change5d": -4.6,
+      "change20d": -4.96,
+      "ma20": 5.1415,
+      "fromMA20": -3.14,
+      "drawdown20": -8.62,
+      "volatility20": 72.24,
       "trend": "震荡",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 6.260000228881836,
-          "adjusted": 6.260000228881836
-        },
         {
           "date": "2026-10-29",
           "close": 6.170000076293945,
@@ -4880,6 +4862,11 @@
           "date": "2026-12-23",
           "close": 5.050000190734863,
           "adjusted": 5.050000190734863
+        },
+        {
+          "date": "2026-12-24",
+          "close": 4.980000019073486,
+          "adjusted": 4.980000019073486
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -4890,11 +4877,11 @@
     },
     "SSMR": {
       "latest": {
-        "price": 12.28,
-        "time": "2026-12-24T17:55:24+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 12.32,
+        "time": "2026-12-24T18:00:02+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/SSMR/",
@@ -4902,22 +4889,17 @@
       },
       "symbol": "SSMR",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 12.53,
-      "change1d": 2.12,
-      "change5d": 4.5,
-      "change20d": 18.99,
-      "ma20": 12.8145,
-      "fromMA20": -2.22,
-      "drawdown20": -13.59,
-      "volatility20": 92.37,
+      "date": "2026-12-24",
+      "close": 12.32,
+      "change1d": -1.68,
+      "change5d": -3.45,
+      "change20d": 11.59,
+      "ma20": 12.8785,
+      "fromMA20": -4.34,
+      "drawdown20": -15.03,
+      "volatility20": 91.62,
       "trend": "震荡",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 13.600000381469727,
-          "adjusted": 13.600000381469727
-        },
         {
           "date": "2026-10-29",
           "close": 13.239999771118164,
@@ -5112,6 +5094,11 @@
           "date": "2026-12-23",
           "close": 12.529999732971191,
           "adjusted": 12.529999732971191
+        },
+        {
+          "date": "2026-12-24",
+          "close": 12.319999694824219,
+          "adjusted": 12.319999694824219
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -5122,11 +5109,11 @@
     },
     "SIND": {
       "latest": {
-        "price": 11.105,
-        "time": "2026-12-24T17:55:06+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 11.12,
+        "time": "2026-12-24T18:00:02+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/SIND/",
@@ -5134,22 +5121,17 @@
       },
       "symbol": "SIND",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 11.11,
-      "change1d": 0.54,
-      "change5d": 14.77,
-      "change20d": 30.4,
-      "ma20": 10.4295,
-      "fromMA20": 6.52,
-      "drawdown20": -11.12,
-      "volatility20": 132.5,
+      "date": "2026-12-24",
+      "close": 11.12,
+      "change1d": 0.09,
+      "change5d": 8.17,
+      "change20d": 10.65,
+      "ma20": 10.483,
+      "fromMA20": 6.08,
+      "drawdown20": -11.04,
+      "volatility20": 119.74,
       "trend": "上涨",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 11.539999961853027,
-          "adjusted": 11.539999961853027
-        },
         {
           "date": "2026-10-29",
           "close": 12.039999961853027,
@@ -5344,6 +5326,11 @@
           "date": "2026-12-23",
           "close": 11.109999656677246,
           "adjusted": 11.109999656677246
+        },
+        {
+          "date": "2026-12-24",
+          "close": 11.119999885559082,
+          "adjusted": 11.119999885559082
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -5354,11 +5341,11 @@
     },
     "DPM": {
       "latest": {
-        "price": 44.59,
-        "time": "2026-12-24T17:55:27+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 44.69,
+        "time": "2026-12-24T18:00:00+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CAD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/DPM.TO/",
@@ -5366,22 +5353,17 @@
       },
       "symbol": "DPM.TO",
       "currency": "CAD",
-      "date": "2026-12-23",
-      "close": 44.54,
-      "change1d": 0.75,
-      "change5d": -0.76,
-      "change20d": 1.48,
-      "ma20": 46.2915,
-      "fromMA20": -3.78,
-      "drawdown20": -9.29,
-      "volatility20": 37.43,
+      "date": "2026-12-24",
+      "close": 44.69,
+      "change1d": 0.34,
+      "change5d": 0.2,
+      "change20d": 0.25,
+      "ma20": 46.297,
+      "fromMA20": -3.47,
+      "drawdown20": -8.98,
+      "volatility20": 37.03,
       "trend": "震荡",
       "series": [
-        {
-          "date": "2026-10-29",
-          "close": 50.41999816894531,
-          "adjusted": 50.41999816894531
-        },
         {
           "date": "2026-10-30",
           "close": 48.54999923706055,
@@ -5576,6 +5558,11 @@
           "date": "2026-12-23",
           "close": 44.540000915527344,
           "adjusted": 44.540000915527344
+        },
+        {
+          "date": "2026-12-24",
+          "close": 44.689998626708984,
+          "adjusted": 44.689998626708984
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -5587,10 +5574,10 @@
     "WRLG": {
       "latest": {
         "price": 0.34,
-        "time": "2026-12-24T17:54:16+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "time": "2026-12-24T17:59:59+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "CAD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/WRLG.V/",
@@ -5598,22 +5585,17 @@
       },
       "symbol": "WRLG.V",
       "currency": "CAD",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "close": 0.34,
       "change1d": 0.0,
-      "change5d": -5.56,
+      "change5d": -8.11,
       "change20d": -20.0,
-      "ma20": 0.3888,
-      "fromMA20": -12.54,
+      "ma20": 0.3845,
+      "fromMA20": -11.57,
       "drawdown20": -22.73,
       "volatility20": 70.1,
       "trend": "下跌",
       "series": [
-        {
-          "date": "2026-10-29",
-          "close": 0.5699999928474426,
-          "adjusted": 0.5699999928474426
-        },
         {
           "date": "2026-10-30",
           "close": 0.5199999809265137,
@@ -5808,6 +5790,11 @@
           "date": "2026-12-23",
           "close": 0.3400000035762787,
           "adjusted": 0.3400000035762787
+        },
+        {
+          "date": "2026-12-24",
+          "close": 0.3400000035762787,
+          "adjusted": 0.3400000035762787
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -5818,11 +5805,11 @@
     },
     "FNV": {
       "latest": {
-        "price": 256.2,
-        "time": "2026-12-24T17:55:18+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 256.55,
+        "time": "2026-12-24T18:00:02+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/FNV/",
@@ -5830,22 +5817,17 @@
       },
       "symbol": "FNV",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 254.54,
-      "change1d": 1.13,
-      "change5d": 1.92,
-      "change20d": 7.36,
-      "ma20": 256.3743,
-      "fromMA20": -0.72,
-      "drawdown20": -6.31,
-      "volatility20": 36.93,
+      "date": "2026-12-24",
+      "close": 256.55,
+      "change1d": 0.79,
+      "change5d": 2.15,
+      "change20d": 4.99,
+      "ma20": 256.9845,
+      "fromMA20": -0.17,
+      "drawdown20": -5.57,
+      "volatility20": 35.62,
       "trend": "震荡",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 238.8000030517578,
-          "adjusted": 238.39581298828125
-        },
         {
           "date": "2026-10-29",
           "close": 231.60000610351562,
@@ -6040,6 +6022,11 @@
           "date": "2026-12-23",
           "close": 254.5399932861328,
           "adjusted": 254.5399932861328
+        },
+        {
+          "date": "2026-12-24",
+          "close": 256.54998779296875,
+          "adjusted": 256.54998779296875
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -6050,11 +6037,11 @@
     },
     "FCX": {
       "latest": {
-        "price": 51.12,
-        "time": "2026-12-24T17:55:32+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 51.18,
+        "time": "2026-12-24T18:01:58+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/FCX/",
@@ -6062,22 +6049,17 @@
       },
       "symbol": "FCX",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 51.53,
-      "change1d": 1.44,
-      "change5d": 7.11,
-      "change20d": 7.96,
-      "ma20": 51.249,
-      "fromMA20": 0.55,
-      "drawdown20": -4.68,
-      "volatility20": 40.78,
-      "trend": "上涨",
+      "date": "2026-12-24",
+      "close": 51.18,
+      "change1d": -0.68,
+      "change5d": 1.37,
+      "change20d": 5.42,
+      "ma20": 51.3805,
+      "fromMA20": -0.39,
+      "drawdown20": -5.33,
+      "volatility20": 40.63,
+      "trend": "震荡",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 66.5999984741211,
-          "adjusted": 66.5999984741211
-        },
         {
           "date": "2026-10-29",
           "close": 66.13999938964844,
@@ -6272,6 +6254,11 @@
           "date": "2026-12-23",
           "close": 51.529998779296875,
           "adjusted": 51.529998779296875
+        },
+        {
+          "date": "2026-12-24",
+          "close": 51.18000030517578,
+          "adjusted": 51.18000030517578
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -6282,11 +6269,11 @@
     },
     "CCJ / CCO": {
       "latest": {
-        "price": 67.55,
-        "time": "2026-12-24T17:55:30+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 67.65,
+        "time": "2026-12-24T18:00:02+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/CCJ/",
@@ -6294,22 +6281,17 @@
       },
       "symbol": "CCJ",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 67.7,
-      "change1d": 1.51,
-      "change5d": 5.3,
-      "change20d": 13.53,
-      "ma20": 65.5105,
-      "fromMA20": 3.34,
-      "drawdown20": -0.54,
-      "volatility20": 36.76,
+      "date": "2026-12-24",
+      "close": 67.65,
+      "change1d": -0.07,
+      "change5d": -0.25,
+      "change20d": 10.2,
+      "ma20": 65.8236,
+      "fromMA20": 2.77,
+      "drawdown20": -0.62,
+      "volatility20": 35.84,
       "trend": "上涨",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 83.83999633789062,
-          "adjusted": 83.61981201171875
-        },
         {
           "date": "2026-10-29",
           "close": 83.48999786376953,
@@ -6504,6 +6486,11 @@
           "date": "2026-12-23",
           "close": 67.69999694824219,
           "adjusted": 67.69999694824219
+        },
+        {
+          "date": "2026-12-24",
+          "close": 67.6500015258789,
+          "adjusted": 67.6500015258789
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -6516,7 +6503,7 @@
       "latest": {
         "price": 56.0,
         "time": "2026-12-24T12:35:03+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6746,11 +6733,11 @@
     },
     "ALB": {
       "latest": {
-        "price": 82.665,
-        "time": "2026-12-24T17:55:32+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 82.71,
+        "time": "2026-12-24T18:00:02+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/ALB/",
@@ -6758,22 +6745,17 @@
       },
       "symbol": "ALB",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 82.54,
-      "change1d": -0.45,
-      "change5d": 6.01,
-      "change20d": 2.88,
-      "ma20": 81.3415,
-      "fromMA20": 1.47,
-      "drawdown20": -3.27,
-      "volatility20": 40.06,
+      "date": "2026-12-24",
+      "close": 82.71,
+      "change1d": 0.21,
+      "change5d": 1.17,
+      "change20d": 1.99,
+      "ma20": 81.4224,
+      "fromMA20": 1.58,
+      "drawdown20": -3.07,
+      "volatility20": 39.91,
       "trend": "震荡",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 96.95999908447266,
-          "adjusted": 96.47614288330078
-        },
         {
           "date": "2026-10-29",
           "close": 93.2699966430664,
@@ -6968,6 +6950,11 @@
           "date": "2026-12-23",
           "close": 82.54000091552734,
           "adjusted": 82.54000091552734
+        },
+        {
+          "date": "2026-12-24",
+          "close": 82.70999908447266,
+          "adjusted": 82.70999908447266
         }
       ],
       "source": "Yahoo Finance 日线",
@@ -6980,7 +6967,7 @@
       "latest": {
         "price": 2.84,
         "time": "2026-12-24T03:15:01+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -7210,11 +7197,11 @@
     },
     "SQM": {
       "latest": {
-        "price": 48.94,
-        "time": "2026-12-24T17:53:54+00:00",
-        "fetchedAt": "2026-12-24T17:55:32.752077+00:00",
+        "price": 48.9,
+        "time": "2026-12-24T18:00:02+00:00",
+        "fetchedAt": "2026-12-24T23:44:32.066563+00:00",
         "currency": "USD",
-        "sessionAtFetch": "regular",
+        "sessionAtFetch": "outside_regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/SQM/",
@@ -7222,22 +7209,17 @@
       },
       "symbol": "SQM",
       "currency": "USD",
-      "date": "2026-12-23",
-      "close": 49.34,
-      "change1d": 0.78,
-      "change5d": 2.64,
-      "change20d": 5.25,
-      "ma20": 48.206,
-      "fromMA20": 2.35,
-      "drawdown20": 0.0,
-      "volatility20": 26.62,
-      "trend": "上涨",
+      "date": "2026-12-24",
+      "close": 48.9,
+      "change1d": -0.89,
+      "change5d": -0.2,
+      "change20d": 2.22,
+      "ma20": 48.259,
+      "fromMA20": 1.33,
+      "drawdown20": -0.89,
+      "volatility20": 26.06,
+      "trend": "震荡",
       "series": [
-        {
-          "date": "2026-10-28",
-          "close": 58.939998626708984,
-          "adjusted": 58.939998626708984
-        },
         {
           "date": "2026-10-29",
           "close": 56.369998931884766,
@@ -7432,6 +7414,11 @@
           "date": "2026-12-23",
           "close": 49.34000015258789,
           "adjusted": 49.34000015258789
+        },
+        {
+          "date": "2026-12-24",
+          "close": 48.900001525878906,
+          "adjusted": 48.900001525878906
         }
       ],
       "source": "Yahoo Finance 日线",
