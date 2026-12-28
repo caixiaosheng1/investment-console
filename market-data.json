@@ -1,15 +1,15 @@
 {
-  "edition": "2026-12-27",
-  "retrievedAt": "2026-12-27T23:13:08.758704+00:00",
+  "edition": "2026-12-28",
+  "retrievedAt": "2026-12-28T03:13:43.726447+00:00",
   "quoteIntervalHours": 4,
   "stocks": {
     "600111": {
       "latest": {
-        "price": 36.01,
-        "time": "2026-12-25T07:00:00+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 36.3,
+        "time": "2026-12-28T02:58:41+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/600111.SS/",
@@ -237,11 +237,11 @@
     },
     "600259": {
       "latest": {
-        "price": 55.37,
-        "time": "2026-12-25T07:00:02+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 56.95,
+        "time": "2026-12-28T02:58:42+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/600259.SS/",
@@ -469,11 +469,11 @@
     },
     "000831": {
       "latest": {
-        "price": 42.72,
-        "time": "2026-12-25T07:04:09+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 42.97,
+        "time": "2026-12-28T02:58:42+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/000831.SZ/",
@@ -701,11 +701,11 @@
     },
     "600392": {
       "latest": {
-        "price": 15.65,
-        "time": "2026-12-25T07:00:00+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 16.25,
+        "time": "2026-12-28T02:58:40+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/600392.SS/",
@@ -933,11 +933,11 @@
     },
     "600549": {
       "latest": {
-        "price": 33.71,
-        "time": "2026-12-25T07:00:02+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 33.52,
+        "time": "2026-12-28T02:58:40+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/600549.SS/",
@@ -1165,11 +1165,11 @@
     },
     "300748 / 06680": {
       "latest": {
-        "price": 26.2,
-        "time": "2026-12-25T07:04:10+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 26.41,
+        "time": "2026-12-28T02:58:40+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/300748.SZ/",
@@ -1397,11 +1397,11 @@
     },
     "000970": {
       "latest": {
-        "price": 9.63,
-        "time": "2026-12-25T07:04:03+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 9.72,
+        "time": "2026-12-28T02:58:42+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/000970.SZ/",
@@ -1629,11 +1629,11 @@
     },
     "300224": {
       "latest": {
-        "price": 15.01,
-        "time": "2026-12-25T07:04:43+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 15.14,
+        "time": "2026-12-28T02:58:40+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/300224.SZ/",
@@ -1861,11 +1861,11 @@
     },
     "600366": {
       "latest": {
-        "price": 10.55,
-        "time": "2026-12-25T07:00:00+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 10.41,
+        "time": "2026-12-28T02:58:42+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/600366.SS/",
@@ -2093,11 +2093,11 @@
     },
     "000795": {
       "latest": {
-        "price": 11.47,
-        "time": "2026-12-25T07:04:15+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 10.84,
+        "time": "2026-12-28T02:58:42+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/000795.SZ/",
@@ -2325,11 +2325,11 @@
     },
     "002645": {
       "latest": {
-        "price": 13.54,
-        "time": "2026-12-25T07:04:12+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 14.89,
+        "time": "2026-12-28T02:58:39+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/002645.SZ/",
@@ -2559,7 +2559,7 @@
       "latest": {
         "price": 16.11,
         "time": "2026-12-24T03:18:28+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2791,7 +2791,7 @@
       "latest": {
         "price": 41.56,
         "time": "2026-12-24T18:00:02+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3031,7 +3031,7 @@
         "quoteUrl": "https://finance.yahoo.com/quote/NEO.TO/",
         "delayNote": "数据源可能延迟；不含盘前盘后，每4小时抓取一次。",
         "refreshError": "Source returned an older quote",
-        "lastAttemptAt": "2026-12-27T23:13:08.758704+00:00"
+        "lastAttemptAt": "2026-12-28T03:13:43.726447+00:00"
       },
       "symbol": "NEO.TO",
       "currency": "CAD",
@@ -3257,7 +3257,7 @@
       "latest": {
         "price": 6.38,
         "time": "2026-12-24T03:15:00+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3489,7 +3489,7 @@
       "latest": {
         "price": 6.75,
         "time": "2026-12-24T18:00:00+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3721,7 +3721,7 @@
       "latest": {
         "price": 6.095,
         "time": "2026-12-24T18:00:00+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3953,7 +3953,7 @@
       "latest": {
         "price": 2.71,
         "time": "2026-12-24T18:00:00+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4183,11 +4183,11 @@
     },
     "600547": {
       "latest": {
-        "price": 24.18,
-        "time": "2026-12-25T07:00:01+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 23.1,
+        "time": "2026-12-28T02:58:41+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/600547.SS/",
@@ -4415,11 +4415,11 @@
     },
     "600938": {
       "latest": {
-        "price": 30.83,
-        "time": "2026-12-25T07:00:01+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "price": 31.11,
+        "time": "2026-12-28T02:58:34+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CNY",
-        "sessionAtFetch": "outside_regular",
+        "sessionAtFetch": "regular",
         "status": "ok",
         "source": "Yahoo Finance 常规交易时段报价",
         "quoteUrl": "https://finance.yahoo.com/quote/600938.SS/",
@@ -4649,7 +4649,7 @@
       "latest": {
         "price": 4.98,
         "time": "2026-12-24T18:00:02+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4881,7 +4881,7 @@
       "latest": {
         "price": 12.32,
         "time": "2026-12-24T18:00:02+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5113,7 +5113,7 @@
       "latest": {
         "price": 11.12,
         "time": "2026-12-24T18:00:02+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5345,7 +5345,7 @@
       "latest": {
         "price": 44.69,
         "time": "2026-12-24T18:00:00+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5577,7 +5577,7 @@
       "latest": {
         "price": 0.34,
         "time": "2026-12-24T17:59:59+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5809,7 +5809,7 @@
       "latest": {
         "price": 256.55,
         "time": "2026-12-24T18:00:02+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6041,7 +6041,7 @@
       "latest": {
         "price": 51.18,
         "time": "2026-12-24T18:01:58+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6273,7 +6273,7 @@
       "latest": {
         "price": 67.65,
         "time": "2026-12-24T18:00:02+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6505,7 +6505,7 @@
       "latest": {
         "price": 56.0,
         "time": "2026-12-24T12:35:03+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6737,7 +6737,7 @@
       "latest": {
         "price": 82.71,
         "time": "2026-12-24T18:00:02+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6969,7 +6969,7 @@
       "latest": {
         "price": 2.84,
         "time": "2026-12-24T03:15:01+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -7201,7 +7201,7 @@
       "latest": {
         "price": 48.9,
         "time": "2026-12-24T18:00:02+00:00",
-        "fetchedAt": "2026-12-27T23:13:08.758704+00:00",
+        "fetchedAt": "2026-12-28T03:13:43.726447+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
