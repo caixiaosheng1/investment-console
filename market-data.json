@@ -1,13 +1,13 @@
 {
   "edition": "2027-01-01",
-  "retrievedAt": "2027-01-01T00:54:35.424213+00:00",
+  "retrievedAt": "2027-01-01T11:46:27.626777+00:00",
   "quoteIntervalHours": 4,
   "stocks": {
     "600111": {
       "latest": {
         "price": 36.47,
         "time": "2026-12-31T07:00:00+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -239,7 +239,7 @@
       "latest": {
         "price": 58.6,
         "time": "2026-12-31T07:00:02+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -471,7 +471,7 @@
       "latest": {
         "price": 42.81,
         "time": "2026-12-31T07:04:24+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -703,7 +703,7 @@
       "latest": {
         "price": 17.77,
         "time": "2026-12-31T07:00:00+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -935,7 +935,7 @@
       "latest": {
         "price": 35.25,
         "time": "2026-12-31T07:00:02+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1167,7 +1167,7 @@
       "latest": {
         "price": 26.69,
         "time": "2026-12-31T07:04:16+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1399,7 +1399,7 @@
       "latest": {
         "price": 9.77,
         "time": "2026-12-31T07:04:54+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1631,7 +1631,7 @@
       "latest": {
         "price": 14.58,
         "time": "2026-12-31T07:04:04+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -1863,7 +1863,7 @@
       "latest": {
         "price": 10.38,
         "time": "2026-12-31T07:00:01+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2095,7 +2095,7 @@
       "latest": {
         "price": 10.97,
         "time": "2026-12-31T07:04:06+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2327,7 +2327,7 @@
       "latest": {
         "price": 14.43,
         "time": "2026-12-31T07:04:42+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2559,7 +2559,7 @@
       "latest": {
         "price": 17.2,
         "time": "2026-12-31T03:18:56+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -2791,7 +2791,7 @@
       "latest": {
         "price": 42.14,
         "time": "2026-12-31T21:00:03+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3023,7 +3023,7 @@
       "latest": {
         "price": 30.32,
         "time": "2026-12-31T21:00:00+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3255,7 +3255,7 @@
       "latest": {
         "price": 6.9,
         "time": "2026-12-31T03:10:15+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3487,7 +3487,7 @@
       "latest": {
         "price": 6.56,
         "time": "2026-12-31T21:00:00+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3719,7 +3719,7 @@
       "latest": {
         "price": 6.45,
         "time": "2026-12-31T21:00:00+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -3951,7 +3951,7 @@
       "latest": {
         "price": 3.27,
         "time": "2026-12-31T21:00:00+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4183,7 +4183,7 @@
       "latest": {
         "price": 24.16,
         "time": "2026-12-31T07:00:00+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4415,7 +4415,7 @@
       "latest": {
         "price": 31.78,
         "time": "2026-12-31T07:00:01+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CNY",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4647,7 +4647,7 @@
       "latest": {
         "price": 4.78,
         "time": "2026-12-31T21:00:02+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -4879,7 +4879,7 @@
       "latest": {
         "price": 11.93,
         "time": "2026-12-31T21:00:02+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5111,7 +5111,7 @@
       "latest": {
         "price": 10.58,
         "time": "2026-12-31T21:00:02+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5343,7 +5343,7 @@
       "latest": {
         "price": 43.28,
         "time": "2026-12-31T21:00:00+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5355,209 +5355,209 @@
       "currency": "CAD",
       "date": "2026-12-31",
       "close": 43.28,
-      "change1d": 1.19,
-      "change5d": -2.1,
-      "change20d": -7.32,
-      "ma20": 45.764,
-      "fromMA20": -5.43,
-      "drawdown20": -11.85,
-      "volatility20": 34.57,
+      "change1d": 1.33,
+      "change5d": -1.97,
+      "change20d": -7.2,
+      "ma20": 45.7049,
+      "fromMA20": -5.31,
+      "drawdown20": -11.73,
+      "volatility20": 34.65,
       "trend": "下跌",
       "series": [
         {
           "date": "2026-11-04",
           "close": 52.22999954223633,
-          "adjusted": 52.22999954223633
+          "adjusted": 52.15917205810547
         },
         {
           "date": "2026-11-05",
           "close": 53.41999816894531,
-          "adjusted": 53.41999816894531
+          "adjusted": 53.347557067871094
         },
         {
           "date": "2026-11-06",
           "close": 55.0099983215332,
-          "adjusted": 55.0099983215332
+          "adjusted": 54.935401916503906
         },
         {
           "date": "2026-11-09",
           "close": 57.83000183105469,
-          "adjusted": 57.83000183105469
+          "adjusted": 57.75157928466797
         },
         {
           "date": "2026-11-10",
           "close": 53.900001525878906,
-          "adjusted": 53.900001525878906
+          "adjusted": 53.826908111572266
         },
         {
           "date": "2026-11-11",
           "close": 52.779998779296875,
-          "adjusted": 52.779998779296875
+          "adjusted": 52.70842742919922
         },
         {
           "date": "2026-11-12",
           "close": 50.560001373291016,
-          "adjusted": 50.560001373291016
+          "adjusted": 50.49143981933594
         },
         {
           "date": "2026-11-13",
           "close": 48.7400016784668,
-          "adjusted": 48.7400016784668
+          "adjusted": 48.67390823364258
         },
         {
           "date": "2026-11-16",
           "close": 47.689998626708984,
-          "adjusted": 47.689998626708984
+          "adjusted": 47.625328063964844
         },
         {
           "date": "2026-11-17",
           "close": 46.09000015258789,
-          "adjusted": 46.09000015258789
+          "adjusted": 46.02750015258789
         },
         {
           "date": "2026-11-18",
           "close": 44.0,
-          "adjusted": 44.0
+          "adjusted": 43.94033432006836
         },
         {
           "date": "2026-11-19",
           "close": 43.0,
-          "adjusted": 43.0
+          "adjusted": 42.941688537597656
         },
         {
           "date": "2026-11-20",
           "close": 40.439998626708984,
-          "adjusted": 40.439998626708984
+          "adjusted": 40.38515853881836
         },
         {
           "date": "2026-11-23",
           "close": 43.20000076293945,
-          "adjusted": 43.20000076293945
+          "adjusted": 43.14141845703125
         },
         {
           "date": "2026-11-24",
           "close": 42.25,
-          "adjusted": 42.25
+          "adjusted": 42.19270706176758
         },
         {
           "date": "2026-11-25",
           "close": 43.88999938964844,
-          "adjusted": 43.88999938964844
+          "adjusted": 43.830482482910156
         },
         {
           "date": "2026-11-26",
           "close": 44.58000183105469,
-          "adjusted": 44.58000183105469
+          "adjusted": 44.51955032348633
         },
         {
           "date": "2026-11-27",
           "close": 46.7599983215332,
-          "adjusted": 46.7599983215332
+          "adjusted": 46.696590423583984
         },
         {
           "date": "2026-11-30",
           "close": 46.59000015258789,
-          "adjusted": 46.59000015258789
+          "adjusted": 46.52682113647461
         },
         {
           "date": "2026-12-01",
           "close": 46.70000076293945,
-          "adjusted": 46.70000076293945
+          "adjusted": 46.63667297363281
         },
         {
           "date": "2026-12-02",
           "close": 47.380001068115234,
-          "adjusted": 47.380001068115234
+          "adjusted": 47.31575012207031
         },
         {
           "date": "2026-12-03",
           "close": 48.939998626708984,
-          "adjusted": 48.939998626708984
+          "adjusted": 48.873634338378906
         },
         {
           "date": "2026-12-04",
           "close": 48.0,
-          "adjusted": 48.0
+          "adjusted": 47.93490982055664
         },
         {
           "date": "2026-12-07",
           "close": 49.099998474121094,
-          "adjusted": 49.099998474121094
+          "adjusted": 49.033416748046875
         },
         {
           "date": "2026-12-08",
           "close": 47.619998931884766,
-          "adjusted": 47.619998931884766
+          "adjusted": 47.555423736572266
         },
         {
           "date": "2026-12-09",
           "close": 49.060001373291016,
-          "adjusted": 49.060001373291016
+          "adjusted": 48.993473052978516
         },
         {
           "date": "2026-12-10",
           "close": 47.369998931884766,
-          "adjusted": 47.369998931884766
+          "adjusted": 47.305763244628906
         },
         {
           "date": "2026-12-11",
           "close": 46.33000183105469,
-          "adjusted": 46.33000183105469
+          "adjusted": 46.267173767089844
         },
         {
           "date": "2026-12-14",
           "close": 44.81999969482422,
-          "adjusted": 44.81999969482422
+          "adjusted": 44.759220123291016
         },
         {
           "date": "2026-12-15",
           "close": 45.40999984741211,
-          "adjusted": 45.40999984741211
+          "adjusted": 45.348419189453125
         },
         {
           "date": "2026-12-16",
           "close": 44.880001068115234,
-          "adjusted": 44.880001068115234
+          "adjusted": 44.81914138793945
         },
         {
           "date": "2026-12-17",
           "close": 44.599998474121094,
-          "adjusted": 44.599998474121094
+          "adjusted": 44.53951644897461
         },
         {
           "date": "2026-12-18",
           "close": 44.02000045776367,
-          "adjusted": 44.02000045776367
+          "adjusted": 43.96030807495117
         },
         {
           "date": "2026-12-21",
           "close": 44.91999816894531,
-          "adjusted": 44.91999816894531
+          "adjusted": 44.85908508300781
         },
         {
           "date": "2026-12-22",
           "close": 44.209999084472656,
-          "adjusted": 44.209999084472656
+          "adjusted": 44.150047302246094
         },
         {
           "date": "2026-12-23",
           "close": 44.540000915527344,
-          "adjusted": 44.540000915527344
+          "adjusted": 44.4796028137207
         },
         {
           "date": "2026-12-24",
           "close": 44.689998626708984,
-          "adjusted": 44.689998626708984
+          "adjusted": 44.62939453125
         },
         {
           "date": "2026-12-29",
           "close": 43.34000015258789,
-          "adjusted": 43.34000015258789
+          "adjusted": 43.281227111816406
         },
         {
           "date": "2026-12-30",
           "close": 42.77000045776367,
-          "adjusted": 42.77000045776367
+          "adjusted": 42.71200180053711
         },
         {
           "date": "2026-12-31",
@@ -5575,7 +5575,7 @@
       "latest": {
         "price": 0.335,
         "time": "2026-12-31T21:00:00+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "CAD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -5807,7 +5807,7 @@
       "latest": {
         "price": 252.06,
         "time": "2026-12-31T21:00:03+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6039,7 +6039,7 @@
       "latest": {
         "price": 56.3,
         "time": "2026-12-31T21:02:37+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6271,7 +6271,7 @@
       "latest": {
         "price": 65.91,
         "time": "2026-12-31T21:00:02+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6503,7 +6503,7 @@
       "latest": {
         "price": 57.8,
         "time": "2026-12-31T12:35:26+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6729,14 +6729,13 @@
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/KAP.IL?range=3mo&interval=1d",
       "quoteUrl": "https://finance.yahoo.com/quote/KAP.IL/history/",
       "basis": "收盘价为原始价格；收益、MA20、回撤和波动率使用调整收盘价，非盘中报价。",
-      "status": "ok",
-      "refreshError": "Source returned older daily data"
+      "status": "ok"
     },
     "ALB": {
       "latest": {
         "price": 81.12,
         "time": "2026-12-31T21:00:03+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -6968,7 +6967,7 @@
       "latest": {
         "price": 2.85,
         "time": "2026-12-31T03:20:23+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "AUD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -7200,7 +7199,7 @@
       "latest": {
         "price": 47.51,
         "time": "2026-12-31T21:00:02+00:00",
-        "fetchedAt": "2027-01-01T00:54:35.424213+00:00",
+        "fetchedAt": "2027-01-01T11:46:27.626777+00:00",
         "currency": "USD",
         "sessionAtFetch": "outside_regular",
         "status": "ok",
@@ -7430,9 +7429,9 @@
     }
   },
   "vix": {
-    "date": "2026-12-30",
-    "close": 16.82,
-    "changePoints": 1.27,
+    "date": "2026-12-31",
+    "close": 17.69,
+    "changePoints": 0.87,
     "source": "Cboe官方历史日线",
     "url": "https://www.cboe.com/tradable-products/vix/",
     "csvUrl": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
